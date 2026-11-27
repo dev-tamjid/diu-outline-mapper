@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DIU Outline Mapper</title>
+    <style>
+        :root {
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text: #0f172a;
+            --muted: #475569;
+            --border: #cbd5e1;
+            --accent: #1d4ed8;
+            --accent-hover: #1e40af;
+            --error-bg: #fef2f2;
+            --error-text: #991b1b;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 2rem 1rem;
+            line-height: 1.5;
+        }
+
+        main {
+            max-width: 720px;
+            margin: 0 auto;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 1.75rem;
+        }
+
+        h1 {
+            margin: 0 0 0.25rem;
+            font-size: 1.6rem;
+        }
+
+        .subtitle {
+            margin: 0 0 1.25rem;
+            color: var(--muted);
+        }
+
+        label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 160px;
+            padding: 0.75rem;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            font: inherit;
+            resize: vertical;
+        }
+
+        textarea:focus,
+        button:focus-visible {
+            outline: 3px solid #93c5fd;
+            outline-offset: 2px;
+        }
+
+        .primary-btn {
+            margin-top: 0.85rem;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            padding: 0.7rem 1.25rem;
+            font: inherit;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .primary-btn:hover {
+            background: var(--accent-hover);
+        }
+
+        .primary-btn:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+
+        .status {
+            margin-top: 1rem;
+            padding: 0.75rem 1rem;
+            border-radius: 8px;
+            display: none;
+        }
+
+        .status.error {
+            display: block;
+            background: var(--error-bg);
+            color: var(--error-text);
+        }
+
+        .status.info {
+            display: block;
+            background: #eff6ff;
+            color: #1e3a8a;
+        }
+
+        .ai-note {
+            margin: 1.25rem 0 0.75rem;
+            font-size: 0.875rem;
+            color: var(--muted);
+        }
+
+        .topic-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: grid;
+            gap: 0.6rem;
+        }
+
+        .topic-item {
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .topic-btn {
+            width: 100%;
+            text-align: left;
+            background: #f8fafc;
+            border: none;
+            padding: 0.85rem 1rem;
+            font: inherit;
+            font-weight: 600;
+            color: var(--text);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .topic-btn:hover {
+            background: #f1f5f9;
+        }
+
+        .topic-detail {
+            padding: 0.85rem 1rem;
+            border-top: 1px solid var(--border);
+            background: #ffffff;
+            color: var(--muted);
+            display: none;
+        }
+
+        .topic-detail.open {
+            display: block;
+        }
+
+        details.extracted {
+            margin-top: 1.25rem;
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+
+        details.extracted pre {
+            white-space: pre-wrap;
+            background: #f1f5f9;
+            padding: 0.75rem;
+            border-radius: 8px;
+            max-height: 200px;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <h1>DIU Outline Mapper</h1>
+        <p class="subtitle">Paste your course outline to get a clear list of topics. Click any topic for a quick
+            explanation.</p>
+
+        <form id="outline-form">
+            <label for="outline-text">Course Outline Text</label>
+            <textarea id="outline-text" placeholder="Paste your course outline here..."></textarea>
+            <button type="submit" id="submit-btn" class="primary-btn">Get Topics</button>
+        </form>
+
+        <div id="status" class="status" role="status" aria-live="polite"></div>
+
+        <section id="results" hidden>
+            <p class="ai-note">AI-generated summary — click any topic to see a 2–3 line explanation.</p>
+            <ul id="topic-list" class="topic-list"></ul>
+
+            <details class="extracted">
+                <summary>View text read by the app</summary>
+                <pre id="extracted-preview"></pre>
+            </details>
+        </section>
+    </main>
+
+    <script>
+        const form = document.getElementById("outline-form");
+        const textarea = document.getElementById("outline-text");
+        const submitBtn = document.getElementById("submit-btn");
+        const statusBox = document.getElementById("status");
+        const resultsSection = document.getElementById("results");
+        const topicList = document.getElementById("topic-list");
+        const extractedPreview = document.getElementById("extracted-preview");
+
+        let currentOutlineText = "";
+        const explanationCache = {}; // Saves explanations so clicking twice is instant
+
+        function showStatus(message, type) {
+            statusBox.textContent = message;
+            statusBox.className = "status " + type;
+        }
+
+        function clearStatus() {
+            statusBox.textContent = "";
+            statusBox.className = "status";
+        }
+
+        form.addEventListener("submit", async (e) => {
+            e.preventDefault();
+            clearStatus();
+            const text = textarea.value.trim();
+
+            if (!text) {
+                showStatus("Please paste your course outline text first.", "error");
+                return;
+            }
+
+            submitBtn.disabled = true;
+            showStatus("Scanning your course outline...", "info");
+            resultsSection.hidden = true;
+            topicList.innerHTML = "";
+
+            try {
+                const res = await fetch("/topics", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({ text })
+                });
+                const data = await res.json();
+
+                if (!res.ok) {
+                    showStatus(data.error || "Something went wrong.", "error");
+                    return;
+                }
+
+                clearStatus();
+                currentOutlineText = data.extracted_text;
+                extractedPreview.textContent = currentOutlineText;
+                renderTopics(data.topics);
+                resultsSection.hidden = false;
+            } catch (err) {
+                showStatus("Could not reach the local server. Is app.py running?", "error");
+            } finally {
+                submitBtn.disabled = false;
+            }
+        });
+
+        function renderTopics(topics) {
+            topics.forEach((topic) => {
+                const li = document.createElement("li");
+                li.className = "topic-item";
+
+                const btn = document.createElement("button");
+                btn.type = "button";
+                btn.className = "topic-btn";
+                btn.setAttribute("aria-expanded", "false");
+
+                const label = document.createElement("span");
+                label.textContent = topic;
+                const icon = document.createElement("span");
+                icon.textContent = "+";
+                btn.append(label, icon);
+
+                const detail = document.createElement("div");
+                detail.className = "topic-detail";
+
+                btn.addEventListener("click", async () => {
+                    const isOpen = detail.classList.contains("open");
+                    if (isOpen) {
+                        detail.classList.remove("open");
+                        btn.setAttribute("aria-expanded", "false");
+                        icon.textContent = "+";
+                        return;
+                    }
+
+                    detail.classList.add("open");
+                    btn.setAttribute("aria-expanded", "true");
+                    icon.textContent = "−";
+
+                    // If we already fetched this topic, show it instantly from cache
+                    if (explanationCache[topic]) {
+                        detail.textContent = explanationCache[topic];
+                        return;
+                    }
+
+                    detail.textContent = "Loading AI explanation...";
+                    try {
+                        const res = await fetch("/explain", {
+                            method: "POST",
+                            headers: { "Content-Type": "application/json" },
+                            body: JSON.stringify({ topic, text: currentOutlineText })
+                        });
+                        const data = await res.json();
+                        if (!res.ok) {
+                            detail.textContent = data.error || "Failed to load explanation.";
+                            return;
+                        }
+                        explanationCache[topic] = data.explanation;
+                        detail.textContent = data.explanation;
+                    } catch {
+                        detail.textContent = "Network error. Click to try again.";
+                    }
+                });
+
+                li.append(btn, detail);
+                topicList.append(li);
+            });
+        }
+    </script>
+</body>
+
+</html>
