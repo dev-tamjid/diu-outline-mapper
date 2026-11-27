@@ -1,21 +1,52 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>DIU Outline Mapper</title>
     <style>
-        :root {
-            --bg: #f8fafc;
-            --card: #ffffff;
-            --text: #0f172a;
-            --muted: #475569;
-            --border: #cbd5e1;
-            --accent: #1d4ed8;
-            --accent-hover: #1e40af;
-            --error-bg: #fef2f2;
-            --error-text: #991b1b;
+        /* Dark Mode (Default) — Obsidian & Champagne Brass */
+        :root,
+        [data-theme="dark"] {
+            --bg: #0d0f0e;
+            --surface: #161917;
+            --surface-soft: #1d211e;
+            --surface-hover: #242926;
+            --ink: #f2efe9;
+            --muted: #9a9f99;
+            --border: #2a2f2c;
+            --border-hover: #3f4641;
+            --accent: #d6ac5b;
+            --accent-hover: #e2bc71;
+            --accent-ink: #14110a;
+            --accent-tint: #252116;
+            --accent-tint-border: #463c24;
+            --error-bg: #251515;
+            --error-border: #5a2a28;
+            --error-text: #f1a7a2;
+            --card-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        }
+
+        /* Light Mode — Warm Alabaster & Bronze */
+        [data-theme="light"] {
+            --bg: #f5f3ee;
+            --surface: #ffffff;
+            --surface-soft: #faf8f4;
+            --surface-hover: #f2eee6;
+            --ink: #171918;
+            --muted: #5c605b;
+            --border: #e0dbd1;
+            --border-hover: #c9c2b5;
+            --accent: #8a611b;
+            --accent-hover: #735015;
+            --accent-ink: #ffffff;
+            --accent-tint: #f5efe2;
+            --accent-tint-border: #dfd1b4;
+            --error-bg: #fdf1f0;
+            --error-border: #e7bdb9;
+            --error-text: #8c2620;
+            --card-shadow: 0 4px 18px rgba(23, 25, 24, 0.06);
         }
 
         * {
@@ -23,98 +54,316 @@
         }
 
         body {
-            font-family: system-ui, -apple-system, sans-serif;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
             background: var(--bg);
-            color: var(--text);
+            color: var(--ink);
             margin: 0;
-            padding: 2rem 1rem;
-            line-height: 1.5;
+            padding: 2.25rem 1rem 3.5rem;
+            line-height: 1.55;
+            transition: background-color 0.2s ease, color 0.2s ease;
         }
 
-        main {
-            max-width: 720px;
+        .container {
+            max-width: 760px;
             margin: 0 auto;
-            background: var(--card);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 1.75rem;
         }
 
-        h1 {
-            margin: 0 0 0.25rem;
-            font-size: 1.6rem;
+        /* Header Bar */
+        .site-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.15rem;
+            padding: 0 0.2rem;
+            flex-wrap: wrap;
+        }
+
+        .brand {
+            display: flex;
+            align-items: baseline;
+            gap: 0.7rem;
+            flex-wrap: wrap;
+        }
+
+        .brand h1 {
+            margin: 0;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: -0.025em;
+            color: var(--ink);
+        }
+
+        .brand-tag {
+            font-size: 0.72rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            color: var(--accent);
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            padding: 0.2rem 0.6rem;
+            border-radius: 999px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+        }
+
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: var(--surface);
+            color: var(--ink);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 0.45rem 0.85rem;
+            font: inherit;
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+        }
+
+        .nav-btn:hover,
+        .nav-btn[aria-expanded="true"] {
+            background: var(--accent-tint);
+            border-color: var(--accent-tint-border);
+            color: var(--accent);
+        }
+
+        .nav-btn svg {
+            width: 15px;
+            height: 15px;
+            flex-shrink: 0;
+        }
+
+        /* Inline About Drawer */
+        .about-panel {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 12px;
+            padding: 1.2rem 1.35rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.93rem;
+            box-shadow: var(--card-shadow);
+        }
+
+        .about-panel[hidden] {
+            display: none;
+        }
+
+        .about-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 0.5rem;
+        }
+
+        .about-header h2 {
+            margin: 0;
+            font-size: 1rem;
+            color: var(--accent);
+            letter-spacing: -0.01em;
+        }
+
+        .about-close {
+            background: transparent;
+            border: none;
+            color: var(--muted);
+            font: inherit;
+            font-size: 0.84rem;
+            font-weight: 600;
+            cursor: pointer;
+            padding: 0.25rem 0.5rem;
+            border-radius: 6px;
+        }
+
+        .about-close:hover {
+            background: var(--surface-soft);
+            color: var(--ink);
+        }
+
+        .about-panel p {
+            margin: 0 0 0.85rem;
+            color: var(--muted);
+        }
+
+        .coverage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 0.75rem;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 0.85rem 1rem;
+        }
+
+        .coverage-item span {
+            display: block;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--muted);
+            font-weight: 600;
+            margin-bottom: 0.15rem;
+        }
+
+        .coverage-item strong {
+            font-size: 0.92rem;
+            color: var(--ink);
+        }
+
+        /* Main Workspace Card */
+        main {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 1.85rem;
+            box-shadow: var(--card-shadow);
         }
 
         .subtitle {
-            margin: 0 0 1.25rem;
+            margin: 0 0 1.45rem;
             color: var(--muted);
+            font-size: 0.97rem;
         }
 
         label {
             display: block;
             font-weight: 600;
-            margin-bottom: 0.4rem;
+            font-size: 0.88rem;
+            letter-spacing: 0.01em;
+            margin-bottom: 0.5rem;
+            color: var(--ink);
         }
 
         textarea {
             width: 100%;
-            min-height: 160px;
-            padding: 0.75rem;
+            min-height: 175px;
+            padding: 0.95rem 1rem;
+            background: var(--surface-soft);
+            color: var(--ink);
             border: 1px solid var(--border);
-            border-radius: 8px;
+            border-radius: 11px;
             font: inherit;
+            font-size: 0.95rem;
             resize: vertical;
+            transition: border-color 0.15s ease, background-color 0.15s ease;
         }
 
-        textarea:focus,
+        textarea::placeholder {
+            color: var(--muted);
+            opacity: 0.75;
+        }
+
+        textarea:focus {
+            background: var(--surface);
+            border-color: var(--accent);
+            outline: 2px solid var(--accent-tint-border);
+            outline-offset: 0;
+        }
+
         button:focus-visible {
-            outline: 3px solid #93c5fd;
+            outline: 2px solid var(--accent);
             outline-offset: 2px;
         }
 
+        .form-actions {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 1rem;
+            margin-top: 1rem;
+            flex-wrap: wrap;
+        }
+
         .primary-btn {
-            margin-top: 0.85rem;
             background: var(--accent);
-            color: #fff;
+            color: var(--accent-ink);
             border: none;
-            border-radius: 8px;
-            padding: 0.7rem 1.25rem;
+            border-radius: 10px;
+            padding: 0.72rem 1.45rem;
             font: inherit;
-            font-weight: 600;
+            font-weight: 700;
+            letter-spacing: -0.01em;
             cursor: pointer;
+            transition: background-color 0.15s ease, transform 0.1s ease;
         }
 
         .primary-btn:hover {
             background: var(--accent-hover);
         }
 
-        .primary-btn:disabled {
-            opacity: 0.6;
-            cursor: not-allowed;
+        .primary-btn:active {
+            transform: translateY(1px);
         }
 
+        .primary-btn:disabled {
+            opacity: 0.55;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .helper-hint {
+            font-size: 0.83rem;
+            color: var(--muted);
+        }
+
+        /* Status Messages */
         .status {
-            margin-top: 1rem;
-            padding: 0.75rem 1rem;
-            border-radius: 8px;
+            margin-top: 1.15rem;
+            padding: 0.85rem 1rem;
+            border-radius: 10px;
+            font-size: 0.92rem;
+            font-weight: 500;
             display: none;
         }
 
         .status.error {
             display: block;
             background: var(--error-bg);
+            border: 1px solid var(--error-border);
             color: var(--error-text);
         }
 
         .status.info {
             display: block;
-            background: #eff6ff;
-            color: #1e3a8a;
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            color: var(--accent);
+        }
+
+        /* Results Section */
+        #results {
+            margin-top: 1.75rem;
+            padding-top: 1.45rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .results-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            gap: 0.75rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .results-header h2 {
+            margin: 0;
+            font-size: 1.05rem;
+            font-weight: 700;
+            letter-spacing: -0.01em;
         }
 
         .ai-note {
-            margin: 1.25rem 0 0.75rem;
-            font-size: 0.875rem;
+            margin: 0;
+            font-size: 0.84rem;
             color: var(--muted);
         }
 
@@ -123,39 +372,74 @@
             padding: 0;
             margin: 0;
             display: grid;
-            gap: 0.6rem;
+            gap: 0.65rem;
         }
 
         .topic-item {
             border: 1px solid var(--border);
-            border-radius: 8px;
+            border-radius: 11px;
             overflow: hidden;
+            background: var(--surface);
+            transition: border-color 0.15s ease;
+        }
+
+        .topic-item:hover {
+            border-color: var(--border-hover);
         }
 
         .topic-btn {
             width: 100%;
             text-align: left;
-            background: #f8fafc;
+            background: var(--surface-soft);
             border: none;
-            padding: 0.85rem 1rem;
+            padding: 0.9rem 1.05rem;
             font: inherit;
             font-weight: 600;
-            color: var(--text);
+            color: var(--ink);
             cursor: pointer;
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 0.85rem;
+            transition: background-color 0.15s ease;
         }
 
         .topic-btn:hover {
-            background: #f1f5f9;
+            background: var(--surface-hover);
+        }
+
+        .topic-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .topic-num {
+            font-size: 0.76rem;
+            font-weight: 700;
+            font-variant-numeric: tabular-nums;
+            color: var(--accent);
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            border-radius: 6px;
+            padding: 0.18rem 0.48rem;
+            flex-shrink: 0;
+        }
+
+        .topic-icon {
+            font-size: 1.15rem;
+            color: var(--accent);
+            font-weight: 500;
+            flex-shrink: 0;
         }
 
         .topic-detail {
-            padding: 0.85rem 1rem;
+            padding: 1rem 1.1rem;
             border-top: 1px solid var(--border);
-            background: #ffffff;
+            background: var(--surface);
             color: var(--muted);
+            font-size: 0.94rem;
+            line-height: 1.6;
             display: none;
         }
 
@@ -163,49 +447,132 @@
             display: block;
         }
 
+        /* Extracted Preview */
         details.extracted {
-            margin-top: 1.25rem;
-            font-size: 0.9rem;
+            margin-top: 1.4rem;
+            font-size: 0.88rem;
             color: var(--muted);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            padding: 0.7rem 0.95rem;
+            background: var(--surface-soft);
+        }
+
+        details.extracted summary {
+            cursor: pointer;
+            font-weight: 600;
+            color: var(--ink);
         }
 
         details.extracted pre {
             white-space: pre-wrap;
-            background: #f1f5f9;
-            padding: 0.75rem;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            padding: 0.9rem;
             border-radius: 8px;
-            max-height: 200px;
+            margin: 0.75rem 0 0;
+            max-height: 220px;
             overflow-y: auto;
+            font-size: 0.83rem;
+            color: var(--ink);
+        }
+
+        @media (max-width: 560px) {
+            body {
+                padding: 1.15rem 0.75rem 2.5rem;
+            }
+
+            main {
+                padding: 1.25rem;
+            }
         }
     </style>
 </head>
 
 <body>
-    <main>
-        <h1>DIU Outline Mapper</h1>
-        <p class="subtitle">Paste your course outline to get a clear list of topics. Click any topic for a quick
-            explanation.</p>
+    <div class="container">
+        <header class="site-header">
+            <div class="brand">
+                <h1>DIU Outline Mapper</h1>
+                <span class="brand-tag">Course Topic Map</span>
+            </div>
 
-        <form id="outline-form">
-            <label for="outline-text">Course Outline Text</label>
-            <textarea id="outline-text" placeholder="Paste your course outline here..."></textarea>
-            <button type="submit" id="submit-btn" class="primary-btn">Get Topics</button>
-        </form>
+            <div class="header-actions">
+                <button type="button" id="theme-btn" class="nav-btn" aria-label="Switch color theme">
+                    <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+                    <span id="theme-label">Light</span>
+                </button>
+                <button type="button" id="about-btn" class="nav-btn" aria-expanded="false" aria-controls="about-panel">
+                    About
+                </button>
+            </div>
+        </header>
 
-        <div id="status" class="status" role="status" aria-live="polite"></div>
-
-        <section id="results" hidden>
-            <p class="ai-note">AI-generated summary — click any topic to see a 2–3 line explanation.</p>
-            <ul id="topic-list" class="topic-list"></ul>
-
-            <details class="extracted">
-                <summary>View text read by the app</summary>
-                <pre id="extracted-preview"></pre>
-            </details>
+        <section id="about-panel" class="about-panel" hidden>
+            <div class="about-header">
+                <h2>About DIU Outline Mapper</h2>
+                <button type="button" id="about-close" class="about-close">Close ✕</button>
+            </div>
+            <p>
+                DIU Outline Mapper turns messy university course outlines into a clean, clickable topic checklist
+                with quick beginner-friendly explanations—all on one screen.
+            </p>
+            <div class="coverage-grid">
+                <div class="coverage-item">
+                    <span>Department Coverage</span>
+                    <strong>Software Engineering (SWE)</strong>
+                </div>
+                <div class="coverage-item">
+                    <span>Past Question Batches</span>
+                    <strong>253, 261, 262 (SE113 — Midterm &amp; Final)</strong>
+                </div>
+            </div>
         </section>
-    </main>
+
+        <main>
+            <p class="subtitle">
+                Paste your DIU course outline below to strip out the clutter and map out every study topic. Click any
+                topic for a short plain-English explanation.
+            </p>
+
+            <form id="outline-form">
+                <label for="outline-text">Course Outline Text</label>
+                <textarea id="outline-text"
+                    placeholder="Paste your course outline here (weekly schedule, syllabus topics, or course objectives)..."></textarea>
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="primary-btn">Map Topics</button>
+                    <span class="helper-hint">Removes dates, exam markers, and duplicate lines automatically.</span>
+                </div>
+            </form>
+
+            <div id="status" class="status" role="status" aria-live="polite"></div>
+
+            <section id="results" hidden>
+                <div class="results-header">
+                    <h2>Course Topics</h2>
+                    <p class="ai-note">AI-generated summary — click any topic to expand.</p>
+                </div>
+                <ul id="topic-list" class="topic-list"></ul>
+
+                <details class="extracted">
+                    <summary>View text read by the app</summary>
+                    <pre id="extracted-preview"></pre>
+                </details>
+            </section>
+        </main>
+    </div>
 
     <script>
+        const htmlEl = document.documentElement;
+        const themeBtn = document.getElementById("theme-btn");
+        const themeIcon = document.getElementById("theme-icon");
+        const themeLabel = document.getElementById("theme-label");
+
+        const aboutBtn = document.getElementById("about-btn");
+        const aboutPanel = document.getElementById("about-panel");
+        const aboutClose = document.getElementById("about-close");
+
         const form = document.getElementById("outline-form");
         const textarea = document.getElementById("outline-text");
         const submitBtn = document.getElementById("submit-btn");
@@ -215,7 +582,40 @@
         const extractedPreview = document.getElementById("extracted-preview");
 
         let currentOutlineText = "";
-        const explanationCache = {}; // Saves explanations so clicking twice is instant
+        let explanationCache = {};
+
+        const SUN_ICON = '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>';
+        const MOON_ICON = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+        function applyTheme(theme) {
+            htmlEl.setAttribute("data-theme", theme);
+            localStorage.setItem("theme", theme);
+            if (theme === "dark") {
+                themeIcon.innerHTML = SUN_ICON;
+                themeLabel.textContent = "Light";
+            } else {
+                themeIcon.innerHTML = MOON_ICON;
+                themeLabel.textContent = "Dark";
+            }
+        }
+
+        // Default to dark mode unless the user previously chose light
+        applyTheme(localStorage.getItem("theme") || "dark");
+
+        themeBtn.addEventListener("click", () => {
+            const current = htmlEl.getAttribute("data-theme");
+            applyTheme(current === "dark" ? "light" : "dark");
+        });
+
+        function toggleAbout(forceClose = false) {
+            const isHidden = aboutPanel.hidden;
+            const shouldOpen = forceClose ? false : isHidden;
+            aboutPanel.hidden = !shouldOpen;
+            aboutBtn.setAttribute("aria-expanded", String(shouldOpen));
+        }
+
+        aboutBtn.addEventListener("click", () => toggleAbout(false));
+        aboutClose.addEventListener("click", () => toggleAbout(true));
 
         function showStatus(message, type) {
             statusBox.textContent = message;
@@ -241,6 +641,7 @@
             showStatus("Scanning your course outline...", "info");
             resultsSection.hidden = true;
             topicList.innerHTML = "";
+            explanationCache = {};
 
             try {
                 const res = await fetch("/topics", {
@@ -268,7 +669,7 @@
         });
 
         function renderTopics(topics) {
-            topics.forEach((topic) => {
+            topics.forEach((topic, index) => {
                 const li = document.createElement("li");
                 li.className = "topic-item";
 
@@ -277,11 +678,23 @@
                 btn.className = "topic-btn";
                 btn.setAttribute("aria-expanded", "false");
 
+                const titleWrap = document.createElement("span");
+                titleWrap.className = "topic-title-wrap";
+
+                const num = document.createElement("span");
+                num.className = "topic-num";
+                num.textContent = String(index + 1).padStart(2, "0");
+
                 const label = document.createElement("span");
                 label.textContent = topic;
+
+                titleWrap.append(num, label);
+
                 const icon = document.createElement("span");
+                icon.className = "topic-icon";
                 icon.textContent = "+";
-                btn.append(label, icon);
+
+                btn.append(titleWrap, icon);
 
                 const detail = document.createElement("div");
                 detail.className = "topic-detail";
@@ -299,7 +712,6 @@
                     btn.setAttribute("aria-expanded", "true");
                     icon.textContent = "−";
 
-                    // If we already fetched this topic, show it instantly from cache
                     if (explanationCache[topic]) {
                         detail.textContent = explanationCache[topic];
                         return;
