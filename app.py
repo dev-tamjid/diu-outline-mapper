@@ -1,11 +1,15 @@
 import json
 import re
+from docx import Document
+from docx.table import Table
+from docx.text.paragraph import Paragraph
 from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 from google import genai
 
 load_dotenv()  # Loads GEMINI_API_KEY from .env
 app = Flask(__name__)
+app.config["MAX_CONTENT_LENGTH"] = 5 * 1024 * 1024  # Cap uploads at 5 MB
 client = genai.Client()
 
 # Backup models in case one returns a 503 (busy server)
@@ -31,7 +35,6 @@ def call_gemini(prompt):
 
 def parse_topic_list(raw_text):
     """Safely extracts a JSON list of strings even if the AI adds extra text."""
-    # Remove markdown code fences like ```json ... ``` if present
     cleaned = re.sub(r"```(?:json)?", "", raw_text).replace("```", "").strip()
     start = cleaned.find("[")
     end = cleaned.rfind("]")
@@ -40,7 +43,6 @@ def parse_topic_list(raw_text):
 
     items = json.loads(cleaned[start : end + 1])
 
-    # Keep only non-empty text items and remove duplicates
     seen = set()
     topics = []
     for item in items:
@@ -51,6 +53,39 @@ def parse_topic_list(raw_text):
     return topics
 
 
+def extract_docx_text(file_stream):
+    """Reads paragraphs AND table cells in exact document order."""
+    doc = Document(file_stream)
+    lines = []
+
+    for block in doc.iter_inner_content():
+        if isinstance(block, Paragraph):
+            text = block.text.strip()
+            if text:
+                lines.append(text)
+        elif isinstance(block, Table):
+            for row in block.rows:
+                # Track cell XML objects so merged cells aren't repeated
+                seen_cells = set()
+                row_texts = []
+                for cell in row.cells:
+                    if cell._tc in seen_cells:
+                        continue
+                    seen_cells.add(cell._tc)
+                    cell_text = " ".join(cell.text.split())
+                    if cell_text:
+                        row_texts.append(cell_text)
+                if row_texts:
+                    lines.append(" | ".join(row_texts))
+
+    return "\n".join(lines)
+
+
+@app.errorhandler(413)
+def file_too_large(_e):
+    return jsonify({"error": "File is too large. Please upload a file smaller than 5 MB."}), 413
+
+
 @app.route("/")
 def home():
     return render_template("index.html")
@@ -58,11 +93,32 @@ def home():
 
 @app.route("/topics", methods=["POST"])
 def get_topics():
-    data = request.get_json(silent=True) or {}
-    outline_text = (data.get("text") or "").strip()
+    uploaded_file = request.files.get("file")
+    pasted_text = (request.form.get("text") or "").strip()
+
+    if uploaded_file and uploaded_file.filename:
+        filename = uploaded_file.filename.lower()
+        if filename.endswith(".doc"):
+            return jsonify({
+                "error": "Old .doc files are not supported. Please save it as .docx or copy and paste the text."
+            }), 400
+        if not filename.endswith(".docx"):
+            return jsonify({
+                "error": "Right now only .docx files (or pasted text) are supported."
+            }), 400
+        try:
+            outline_text = extract_docx_text(uploaded_file.stream).strip()
+        except Exception:
+            return jsonify({
+                "error": "Could not read that .docx file. Make sure it isn't corrupted or password-protected."
+            }), 400
+    else:
+        outline_text = pasted_text
 
     if len(outline_text) < 30:
-        return jsonify({"error": "Please paste a course outline (at least a few lines of text)."}), 400
+        return jsonify({
+            "error": "Not enough readable text found. Please upload a valid outline or paste the text directly."
+        }), 400
 
     prompt = f"""
 You are helping a university student understand a messy course outline.
@@ -82,7 +138,7 @@ Course Outline:
         raw_reply = call_gemini(prompt)
         topics = parse_topic_list(raw_reply)
         if not topics:
-            return jsonify({"error": "No course topics were found in that text."}), 422
+            return jsonify({"error": "No course topics were found in that outline."}), 422
         return jsonify({"topics": topics, "extracted_text": outline_text})
     except Exception:
         return jsonify({"error": "Could not extract topics right now. Please try again in a moment."}), 503
