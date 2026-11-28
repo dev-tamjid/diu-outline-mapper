@@ -6,6 +6,7 @@ from docx.text.paragraph import Paragraph
 from dotenv import load_dotenv
 from flask import Flask, jsonify, render_template, request
 from google import genai
+from pypdf import PdfReader
 
 load_dotenv()  # Loads GEMINI_API_KEY from .env
 app = Flask(__name__)
@@ -65,7 +66,6 @@ def extract_docx_text(file_stream):
                 lines.append(text)
         elif isinstance(block, Table):
             for row in block.rows:
-                # Track cell XML objects so merged cells aren't repeated
                 seen_cells = set()
                 row_texts = []
                 for cell in row.cells:
@@ -79,6 +79,20 @@ def extract_docx_text(file_stream):
                     lines.append(" | ".join(row_texts))
 
     return "\n".join(lines)
+
+
+def extract_pdf_text(file_stream):
+    """Extracts readable text from every page of a PDF file."""
+    reader = PdfReader(file_stream)
+    if reader.is_encrypted:
+        raise ValueError("PDF is password-protected.")
+
+    pages = []
+    for page in reader.pages:
+        text = (page.extract_text() or "").strip()
+        if text:
+            pages.append(text)
+    return "\n".join(pages)
 
 
 @app.errorhandler(413)
@@ -102,15 +116,27 @@ def get_topics():
             return jsonify({
                 "error": "Old .doc files are not supported. Please save it as .docx or copy and paste the text."
             }), 400
-        if not filename.endswith(".docx"):
+        elif filename.endswith(".docx"):
+            try:
+                outline_text = extract_docx_text(uploaded_file.stream).strip()
+            except Exception:
+                return jsonify({
+                    "error": "Could not read that .docx file. Make sure it isn't corrupted or password-protected."
+                }), 400
+        elif filename.endswith(".pdf"):
+            try:
+                outline_text = extract_pdf_text(uploaded_file.stream).strip()
+            except Exception:
+                return jsonify({
+                    "error": "Could not read that .pdf file. Make sure it isn't corrupted or password-protected."
+                }), 400
+            if len(outline_text) < 30:
+                return jsonify({
+                    "error": "This PDF looks like a scanned image with no selectable text. Please upload a .docx or paste the outline text."
+                }), 400
+        else:
             return jsonify({
-                "error": "Right now only .docx files (or pasted text) are supported."
-            }), 400
-        try:
-            outline_text = extract_docx_text(uploaded_file.stream).strip()
-        except Exception:
-            return jsonify({
-                "error": "Could not read that .docx file. Make sure it isn't corrupted or password-protected."
+                "error": "Only .docx and .pdf files (or pasted text) are supported."
             }), 400
     else:
         outline_text = pasted_text

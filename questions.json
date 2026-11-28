@@ -1,0 +1,2226 @@
+{
+  "SE113": {
+    "course_title": "Introduction to Software Engineering",
+    "department": "SWE",
+    "questions": [
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "3",
+        "question": "Scenario A: A student uses a program to create documents, format text, insert images, and prepare assignments for university courses. Scenario B: A computer starts and uses a program that manages the CPU, memory, keyboard, mouse, and other hardware so that other programs can run properly. Scenario C: A computer user runs a program to remove unnecessary files, free up disk space, and improve the computer's storage management. Determine the software types based on the scenarios and demonstrate these software types with examples.",
+        "keywords": [
+          "software types",
+          "application software",
+          "system software",
+          "utility software"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "4",
+        "question": "A software company is developing a large healthcare management system, but frequent requirement changes cause rework. The team faces tight deadlines, limited budgets, rapidly changing technologies, and a shortage of experienced engineers while trying to maintain software quality and security. Demonstrate the major challenges of Software Engineering presented in the scenario.",
+        "keywords": [
+          "software engineering challenges",
+          "requirement changes",
+          "software quality",
+          "software security"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "8",
+        "question": "A bank is developing a new online banking system. The project manager wants the team to plan testing activities alongside development and ensure that each development phase has a corresponding testing phase before the software is released. Decide which SDLC model is described in the scenario. Draw the model and provide a detailed explanation of the SDLC model.",
+        "keywords": [
+          "sdlc",
+          "v-model",
+          "verification and validation",
+          "software testing"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "A software company follows two different SDLC approaches. In the first approach, the development team continuously adapts to changing customer requirements and delivers working software frequently. In the second approach, the team works in short, fixed-length development cycles, holds daily meetings, and reviews progress at the end of each cycle. Differentiate between the two SDLC models described in the scenario.",
+        "keywords": [
+          "sdlc",
+          "agile",
+          "scrum",
+          "iterative development"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "Are the Daily Scrum meeting and Sprint Review mandatory events in the Scrum process? Express your opinion with proper explanation.",
+        "keywords": [
+          "scrum",
+          "daily scrum",
+          "sprint review",
+          "scrum events"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "4",
+        "question": "During the testing phase, a team discovers that 60% of the features do not meet client requirements. Demonstrate which phase of the SDLC failed, and how could it have been prevented?",
+        "keywords": [
+          "sdlc",
+          "requirement analysis",
+          "testing phase",
+          "client requirements"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "3",
+        "question": "Classify the major types of software with suitable examples and determine the importance of software quality characteristics in software development and user satisfaction.",
+        "keywords": [
+          "software types",
+          "software quality",
+          "quality characteristics",
+          "user satisfaction"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "3",
+        "question": "Illustrate the difference between the V model and Spiral model with a proper example.",
+        "keywords": [
+          "v-model",
+          "spiral model",
+          "sdlc models",
+          "risk analysis"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1d",
+        "marks": "5",
+        "question": "A hospital wants to develop a patient management system. Before development starts, all requirements are clearly defined and approved by the hospital authority. The system must be highly reliable because it will manage patient records and medical reports. The development team plans testing activities alongside each development phase to ensure that every feature works according to the specified requirements. Determine which SDLC model is the best fit for the above scenario and explain the reason.",
+        "keywords": [
+          "sdlc",
+          "v-model",
+          "software reliability",
+          "software testing"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "A mobile application development team releases small updates regularly. New requirements may appear at any stage of development. The team wants to limit the number of ongoing tasks and continuously monitor the workflow. To improve transparency, they use a visual board where tasks move through different stages such as To Do, In Progress and Done. The team has a rule that no more than 3 tasks can be in the In Progress column at the same time. Explain the most appropriate Agile framework for this scenario. What is the rule described called, and why is it important?",
+        "keywords": [
+          "agile",
+          "kanban",
+          "wip limit",
+          "visual board",
+          "workflow management"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "Describe how Pair Programming works in XP. What are its advantages over solo development?",
+        "keywords": [
+          "extreme programming",
+          "xp",
+          "pair programming",
+          "agile"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "4",
+        "question": "A software company is hired to develop a National Online Library Management System. Project characteristics: The system will serve thousands of users; Requires requirement analysis, design, implementation, testing, and maintenance; Some modules (search, login, reporting) can be developed separately; The government demands documentation and formal reviews; The team wants to understand which development process and models are appropriate before starting. Based on the above scenario, explain the importance of Software Engineering practices for this project.",
+        "keywords": [
+          "software engineering practices",
+          "documentation",
+          "formal reviews",
+          "large-scale software"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "5",
+        "question": "A software company is hired to develop a National Online Library Management System. Project characteristics: The system will serve thousands of users; Requires requirement analysis, design, implementation, testing, and maintenance; Some modules (search, login, reporting) can be developed separately; The government demands documentation and formal reviews; The team wants to understand which development process and models are appropriate before starting. Based on the above scenario, describe the phases of SDLC and explain how each phase would contribute to this project.",
+        "keywords": [
+          "sdlc",
+          "sdlc phases",
+          "requirement analysis",
+          "software design",
+          "software maintenance"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "4",
+        "question": "A software company is hired to develop a National Online Library Management System. Project characteristics: The system will serve thousands of users; Requires requirement analysis, design, implementation, testing, and maintenance; Some modules (search, login, reporting) can be developed separately; The government demands documentation and formal reviews; The team wants to understand which development process and models are appropriate before starting. Based on the above scenario, differentiate between Waterfall and Spiral models using examples from the scenario.",
+        "keywords": [
+          "waterfall model",
+          "spiral model",
+          "sdlc models",
+          "risk management"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1d",
+        "marks": "5",
+        "question": "A software company is hired to develop a National Online Library Management System. Project characteristics: The system will serve thousands of users; Requires requirement analysis, design, implementation, testing, and maintenance; Some modules (search, login, reporting) can be developed separately; The government demands documentation and formal reviews; The team wants to understand which development process and models are appropriate before starting. The management considers using the V model. Explain how this model would work for this project and describe two advantages and two disadvantages of this model.",
+        "keywords": [
+          "v-model",
+          "sdlc models",
+          "verification and validation",
+          "advantages and disadvantages"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "A startup is developing a Food Delivery Mobile App. Project characteristics: Requirements change every week; Customers frequently request new features; The team is small (6 developers); Fast release and continuous improvement are required; Work items include both new features and bug fixes. As a software engineer involved in the above project, select and apply an appropriate modern methodology among Scrum, XP, or Kanban. Select the most suitable methodology and demonstrate reasoning behind your selection.",
+        "keywords": [
+          "agile methodologies",
+          "scrum",
+          "xp",
+          "kanban",
+          "methodology selection"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "4",
+        "question": "A startup is developing a Food Delivery Mobile App. Project characteristics: Requirements change every week; Customers frequently request new features; The team is small (6 developers); Fast release and continuous improvement are required; Work items include both new features and bug fixes. As a software engineer involved in the above project, select and apply an appropriate modern methodology among Scrum, XP, or Kanban. Demonstrate how the software engineers will organize the workflow (form/graph/roles/events/board/iterations).",
+        "keywords": [
+          "agile workflow",
+          "scrum",
+          "kanban",
+          "xp",
+          "roles and events"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "2",
+        "question": "A software company is developing an online hospital management system and plans to use AI throughout the Software Development Life Cycle (SDLC). Discuss the use of AI in each phase of the SDLC based on the above scenario.",
+        "keywords": [
+          "ai in sdlc",
+          "sdlc",
+          "artificial intelligence",
+          "software development life cycle"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "3",
+        "question": "A software company is developing a new online shopping application. Before starting the actual development, the team creates a basic version of the system to demonstrate its features, collect user feedback, and identify requirement changes early. Explain the concept of a software prototype based on the above scenario.",
+        "keywords": [
+          "software prototype",
+          "prototyping",
+          "user feedback",
+          "requirement changes"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "A developer analyzes the internal logic and execution paths of a student grading program to test it. At the same time, the system accepts marks between 0 and 100, so the tester checks values just below, at, and just above the boundaries. Demonstrate the type of testing techniques used in both scenarios.",
+        "keywords": [
+          "software testing",
+          "white-box testing",
+          "black-box testing",
+          "boundary value analysis"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "Calculate the Cyclomatic Complexity using adjacency matrix, predicated nodes and region from the above Control Flow Graph (CFG). [CFG with nodes 1 to 9 and directed edges: 1->2, 2->3, 3->4, 3->9, 4->5, 4->6, 5->7, 6->8, 7->8, 8->3]",
+        "keywords": [
+          "cyclomatic complexity",
+          "control flow graph",
+          "adjacency matrix",
+          "predicate nodes",
+          "white-box testing"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "10",
+        "question": "The project consists of the following tasks (Activity | Dependency | Duration): A | B | 2; B | - | 4; C | B | 3; D | C | 2; E | C | 5; F | A | 4; G | D,E | 6; H | E,F,G | 7; I | H | 5. Draw the task dependency diagram. Then, demonstrate the critical path and total project duration and illustrate the significance of Float = 0, Float>0 in Critical Path analysis.",
+        "keywords": [
+          "critical path method",
+          "task dependency diagram",
+          "float",
+          "project scheduling",
+          "project management"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "Assume that the expected size of an embedded software project is 48.3 KLOC. Using the coefficients in the table below and the Basic COCOMO model, calculate Effort, Development Time and Number of People required to complete the project. Table (Project Class | ab | bb | cb | db): Organic | 2.4 | 1.05 | 2.5 | 0.38; Semidetached | 3.0 | 1.05 | 2.5 | 0.38; Embedded | 3.6 | 1.12 | 2.5 | 0.12.",
+        "keywords": [
+          "basic cocomo",
+          "cocomo model",
+          "effort estimation",
+          "development time",
+          "software cost estimation"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "4a",
+        "marks": "5",
+        "question": "Demonstrate software risks and the seven principles of risk management.",
+        "keywords": [
+          "software risks",
+          "risk management",
+          "seven principles of risk management",
+          "project management"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "4b",
+        "marks": "5",
+        "question": "Two software engineers are evaluating a newly developed mobile banking application. Rahim evaluates the software by collecting users' opinions about its usability and interface design, while Karim evaluates the software by measuring response time, error rate, and system performance using numerical data. Determine which type of quality assessment Rahim and Karim are performing, and provide proper justification to support your answer.",
+        "keywords": [
+          "software quality",
+          "quality assessment",
+          "qualitative assessment",
+          "quantitative assessment",
+          "software metrics"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "5",
+        "question": "A company, TechNova Solutions, is developing an Online Healthcare Management System (OHMS) for multiple hospitals. The system includes modules for patient registration, appointment scheduling, electronic medical records, billing, and reporting. The team consists of developers, testers, and a project manager. During development, the team faces requirement changes, tight deadlines, and integration risks. Explain the phases of software project management in the context of the OHMS project.",
+        "keywords": [
+          "software project management",
+          "project management phases",
+          "project lifecycle",
+          "project planning"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "3",
+        "question": "A company, TechNova Solutions, is developing an Online Healthcare Management System (OHMS) for multiple hospitals. The system includes modules for patient registration, appointment scheduling, electronic medical records, billing, and reporting. The team consists of developers, testers, and a project manager. During development, the team faces requirement changes, tight deadlines, and integration risks. Define software testing and explain its importance for this system.",
+        "keywords": [
+          "software testing",
+          "importance of testing",
+          "software quality",
+          "verification"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1c",
+        "marks": "2",
+        "question": "A company, TechNova Solutions, is developing an Online Healthcare Management System (OHMS) for multiple hospitals. The system includes modules for patient registration, appointment scheduling, electronic medical records, billing, and reporting. The team consists of developers, testers, and a project manager. During development, the team faces requirement changes, tight deadlines, and integration risks. The OHMS appointment scheduling system allows booking appointments between 1 and 30 days in advance. Explain how Boundary Value Analysis (BVA) can help in identifying important test cases at the limits of this input range.",
+        "keywords": [
+          "boundary value analysis",
+          "bva",
+          "black-box testing",
+          "test cases"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "8",
+        "question": "The project consists of the following tasks (Task | Duration (weeks) | Dependency): A | 3 | -; B | 4 | A; C | 3 | A; D | 5 | B; E | 4 | B, C; F | 3 | C; G | 2 | D, E, F; H | 4 | G. Draw the task dependency diagram and demonstrate the critical path and total project duration.",
+        "keywords": [
+          "critical path method",
+          "task dependency diagram",
+          "project scheduling",
+          "project duration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "Calculate the Cyclomatic Complexity using adjacency matrix and predicated nodes from the above Control Flow Graph (CFG). [CFG with nodes 1 to 7 and directed edges: 1->2, 1->6, 2->3, 2->4, 3->5, 4->5, 5->6, 6->7]",
+        "keywords": [
+          "cyclomatic complexity",
+          "control flow graph",
+          "adjacency matrix",
+          "predicate nodes"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "A company, TechNova Solutions, is developing an Online Healthcare Management System (OHMS) for multiple hospitals. The system includes modules for patient registration, appointment scheduling, electronic medical records, billing, and reporting. The team consists of developers, testers, and a project manager. During development, the team faces requirement changes, tight deadlines, and integration risks. Outline three risks in the OHMS project from Question 1 and discuss mitigation strategies for any one of them.",
+        "keywords": [
+          "software risks",
+          "risk management",
+          "risk mitigation",
+          "project management"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "A company, TechNova Solutions, is developing an Online Healthcare Management System (OHMS) for multiple hospitals. The system includes modules for patient registration, appointment scheduling, electronic medical records, billing, and reporting. The team consists of developers, testers, and a project manager. During development, the team faces requirement changes, tight deadlines, and integration risks. Explain any two appropriate software testing techniques with examples from the scenario described in Question 1.",
+        "keywords": [
+          "software testing",
+          "testing techniques",
+          "black-box testing",
+          "white-box testing",
+          "integration testing"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "5",
+        "question": "Assume that the expected size of an organic software project is 43.1 KLOC. Using the coefficients in the table below and the Basic COCOMO model, calculate Effort, Development Time and Number of People required to complete the project. Table (Project Class | ab | bb | cb | db): Organic | 2.4 | 1.05 | 2.5 | 0.38; Semidetached | 3.0 | 1.12 | 2.5 | 0.38; Embedded | 3.6 | 1.20 | 2.5 | 0.12.",
+        "keywords": [
+          "basic cocomo",
+          "cocomo model",
+          "effort estimation",
+          "development time",
+          "software cost estimation"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "5",
+        "question": "A software team is developing an online food delivery application. One module calculates the delivery fee based on distance, time, and discount codes. Another module retrieves real-time distance data from an external map API. During development, the team notices that the delivery fee calculations are producing unexpected results, and sometimes the system fails when the map API responds slowly. Based on the scenario, Classify whether Unit Testing or Integration Testing is the most suitable testing approach to apply first. Clarify your choice with proper reasons.",
+        "keywords": [
+          "unit testing",
+          "integration testing",
+          "software testing",
+          "testing strategy"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "5",
+        "question": "A software team is developing an online food delivery application. One module calculates the delivery fee based on distance, time, and discount codes. Another module retrieves real-time distance data from an external map API. During development, the team notices that the delivery fee calculations are producing unexpected results, and sometimes the system fails when the map API responds slowly. Observe two risks from the above scenario and discuss suitable risk responses for them.",
+        "keywords": [
+          "software risks",
+          "risk management",
+          "risk response",
+          "risk mitigation"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "8",
+        "question": "BD transportation authority operates an online smart ticketing system where passengers can create accounts, log in, purchase bus/train tickets, recharge travel cards, and view trip history. Conductors can check passenger bookings, validate QR codes, and report route issues in real time. The transport admin manages route schedules, fare updates, driver profiles, and system-wide operations to ensure smooth and efficient public transportation services. Derive the functional requirements and actors from the scenario and draw a Use Case Diagram using appropriate include and extend relationships.",
+        "keywords": [
+          "functional requirements",
+          "use case diagram",
+          "actors",
+          "include and extend",
+          "uml"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "Adjacency Matrix (8x8, rows 1 to 8): Row 1: [0, 1, 0, 0, 0, 0, 0, 0]; Row 2: [0, 0, 1, 1, 0, 0, 0, 0]; Row 3: [0, 0, 0, 0, 1, 0, 0, 0]; Row 4: [0, 0, 0, 0, 0, 1, 1, 0]; Row 5: [0, 1, 0, 0, 0, 0, 0, 1]; Row 6: [0, 0, 0, 0, 0, 0, 0, 1]; Row 7: [0, 0, 0, 0, 0, 0, 0, 1]; Row 8: [0, 0, 0, 0, 0, 0, 0, 0]. a) Draw the control-flow-graph from the adjacency matrix b) Compute the cyclomatic complexity of the drawn CFG.",
+        "keywords": [
+          "adjacency matrix",
+          "control flow graph",
+          "cyclomatic complexity",
+          "white-box testing"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "A university is planning to build an AI-based facial recognition attendance system. As the project manager, describe the key actions you would take in each phase of the Project Management Life Cycle to address challenges such as limited budget and a tight schedule.",
+        "keywords": [
+          "project management life cycle",
+          "project manager",
+          "budget constraints",
+          "schedule management"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "A project team is estimating effort using the Intermediate COCOMO model. They estimated the size of the project to be 90 KLOC. Assume the project has a few cost drivers and their estimated EAF value is 2.002. Module Coefficients Table (Mode | ai | bi | ci/cb | di/db): Organic | 2.4 | 1.05 | 2.5 | 0.38; Semi-Detached | 3.0 | 1.12 | 2.5 | 0.35; Embedded | 3.6 | 1.2 | 2.5 | 0.32. Compute the following using the Semi-Detached Mode of Intermediate COCOMO model: 1) Total effort required, 2) Development time, 3) the number of people required.",
+        "keywords": [
+          "intermediate cocomo",
+          "cocomo model",
+          "effort estimation",
+          "eaf",
+          "software cost estimation"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "5",
+        "question": "Visualize the network diagram from the above table. Observe all the possible paths and their duration to compute the critical path of the project. Table (Activity | Immediate Predecessor | Estimated Duration): A | None | 5; B | A, C | 4; C | None | 6; D | C | 5; E | B | 9; F | D | 7; G | E | 5; I | F, G | 6; H | I | 5.",
+        "keywords": [
+          "network diagram",
+          "critical path method",
+          "project scheduling",
+          "project management"
+        ]
+      }
+    ]
+  },
+  "SE111": {
+    "course_title": "Computer Fundamentals",
+    "department": "SWE",
+    "questions": [
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "6",
+        "question": "NOVA Systems is setting up a new computer lab for a university. When a lab computer is switched on, a special software is the first to be loaded into memory; it manages all the hardware parts, files and running programs so that the machine works properly. Students write programs in C++ and Java, and the lab uses a tool that translates a complete program into machine-readable form at one go, while another tool executes a Python program by converting it line by line. A tool that converts assembly-level programs into machine-level programs is also installed. When a new printer and a scanner are connected, small programs are installed so that the computer can control and monitor each specific device. Students then use a word processor to prepare their reports, a task-specific program that performs only a single job. Finally, the lab technician runs antivirus, backup and disk management tools to assist the main system software in keeping the lab computers healthy. Based on the scenario, classify the types of software described and explain each briefly along with its function.",
+        "keywords": [
+          "types of software",
+          "operating system",
+          "language translators",
+          "device drivers",
+          "utility software"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "9",
+        "question": "i) Convert 2C9₁₆ to its Base 7 equivalent Number. ii) Convert 10110.01101₂ to its Base 10 equivalent Number. iii) Convert 1011101101.101₂ to its Octal and Hexadecimal equivalent Numbers using the shortcut method.",
+        "keywords": [
+          "number system",
+          "base conversion",
+          "binary",
+          "octal",
+          "hexadecimal"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "DIU Robotics Lab uses a safety interlock on its conveyor motor. The system is connected to two inputs: the start button (A) and the guard-door sensor (B). A red warning LED is designed with a strict rule: the LED turns OFF only when the start button is pressed and the guard door is fully closed at the same time. In all other situations, whether one condition is missing or both are missing, the red warning LED stays ON to indicate that the machine is not safe to run. Identify the logic gate used in the above scenario, write its truth table and illustrate its implementation using only NOR gates with a diagram.",
+        "keywords": [
+          "logic gates",
+          "nand gate",
+          "nor gate",
+          "universal gates",
+          "truth table"
+        ]
+      },
+      {
+        "batch": "263",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "DIU Robotics Lab has an automatic charging dock for its mobile robots. The dock controller reads three sensors and drives a charging relay and a fault alarm. Inputs: A = 1 if the robot is docked; B = 1 if the battery is low; C = 1 if the charger is faulty. Outputs: Y (charging relay ON), Z (fault alarm ON). 1. The charging relay turns ON if the robot is docked and the battery is low, or if the robot is docked, the battery is not low and the charger is not faulty. 2. The alarm sounds if the charger is faulty and the robot is docked, or if the charger is faulty, the robot is docked and the battery is low. Derive the Boolean expression for each output, and then: i) Minimize each expression using the laws of Boolean algebra, identifying the law used in each step. ii) Diagram the logic circuit of the minimized expressions using AND, OR and NOT gates as required.",
+        "keywords": [
+          "boolean algebra",
+          "boolean expression",
+          "boolean simplification",
+          "logic circuit",
+          "logic gates"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "6",
+        "question": "JEBON INC. is an analytics company who is processing millions of sales transactions every day to generate business insights. All raw transaction records from different branches are first kept in a large storage system that preserves data even when the computer is turned off. When analysts run a report, the required dataset and analysis software are loaded into a faster working area so that the processor can access them quickly during active processing. While generating reports, the system notices that some instructions like sorting and filtering operations are used repeatedly. So, the system keeps them in a very small storage area close to the processor to reduce repeated access time. During each calculation step like adding totals or comparing values, the processor temporarily holds a few numbers directly inside itself to perform operations instantly before moving to the next task. This temporary memory helps to transfer data, instructions from one component to another. Based on the scenario, explain the components briefly along with their functions in processing.",
+        "keywords": [
+          "computer memory",
+          "memory hierarchy",
+          "secondary storage",
+          "ram",
+          "cache memory",
+          "registers"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "9",
+        "question": "i) Convert F16A₁₆ to its Base 6 equivalent Number. ii) Convert 10111.110111001₂ to its Base 10 equivalent Number. iii) Convert 951₁₁ to its Base 9 equivalent Number.",
+        "keywords": [
+          "number system",
+          "base conversion",
+          "hexadecimal",
+          "binary",
+          "decimal"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "DIU Data Science Lab uses an automated safety alert system to monitor its main entrance. The system is connected to two sensors. One checks whether the door is open and the other detects any movement near the entrance. The alarm system is designed with a strict rule. If either the door is open or any motion is detected, the system immediately considers the area unsafe and does not allow the \"safe status\" indicator to turn on. Only when the door remains fully closed and there is no movement at all does the system confirm that everything is secure and activates the safe indicator. In all other situations, the system stays in an alert state, treating any detected activity as a potential risk. Identify the logic gate used in the above scenario and illustrate the work using a diagram for each implementation.",
+        "keywords": [
+          "logic gates",
+          "nor gate",
+          "universal gates",
+          "logic circuit"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "Identify the final output for each logic gates from the given logic circuit diagram also simplify the output result and prove your simplification using truth table. [Combinational logic circuit diagram with inputs X, Y, Z using NOT, AND, and OR gates producing final Output]",
+        "keywords": [
+          "logic circuit",
+          "boolean simplification",
+          "truth table",
+          "logic gates",
+          "boolean algebra"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "6",
+        "question": "When a computer is powered on, it follows a set of built-in instructions that guide it to check hardware components and load the operating system. These instructions are permanently stored inside the system and remain available even when the power is turned off. After startup, the computer uses a fast working space to store currently running programs and open files, allowing them to be accessed quickly. To make processing even faster, the system also relies on a very small and ultra-fast memory, which is located close to the processor. This component temporarily holds the most frequently used data and instructions. This helps the processor avoid repeatedly fetching data from the main working space and improves overall speed. When the computer is turned off or power is interrupted, all temporary working and high-speed data are cleared, while the built-in startup instructions remain unchanged. Based on the scenario, explain the components briefly along with their functions in processing.",
+        "keywords": [
+          "computer memory",
+          "rom",
+          "ram",
+          "cache memory",
+          "memory hierarchy"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "9",
+        "question": "i) Convert 11011₂ to its Base 16 equivalent Number. ii) Convert 0111101.101110₂ to its Base 10 equivalent Number. iii) Convert 456₁₁ to its Base 4 equivalent Number.",
+        "keywords": [
+          "number system",
+          "base conversion",
+          "binary",
+          "hexadecimal",
+          "decimal"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "An engineer designs a digital circuit using only one type of logic gate to simplify hardware. By connecting its inputs, he saw that the gate acts as an inverter. By combining two gates, it produces an output only when both inputs are active. With another arrangement, he connects three gates and observes that the same gate generates an output when at least one of its inputs is active. Identify the logic gate the engineer used in the above scenario and illustrate the work using a diagram for each implementation.",
+        "keywords": [
+          "universal gates",
+          "nand gate",
+          "logic gates",
+          "logic circuit"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "7",
+        "question": "Identify the final output for each logic gates from the given logic circuit diagram also simplify the output result and prove your simplification using truth table. [Combinational logic circuit diagram with inputs X, Y, Z using AND, OR, XOR, and NOT gates producing final Output]",
+        "keywords": [
+          "logic circuit",
+          "boolean simplification",
+          "truth table",
+          "logic gates",
+          "boolean algebra"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "10+10",
+        "question": "Lionel Messi has signed a performance-based bonus contract with Barcelona. After every match, the club calculates his bonus based on his performance. The bonus policy is as follows: Messi earns 5,000 BDT for each goal he scores. He earns 3,000 BDT for each assist. If Messi scores 2 or more goals in the match, he receives an additional 10,000 BDT as a performance bonus. If the team loses the match, 5,000 BDT is deducted from his total bonus. i. Construct an algorithm to find the total bonus Messi will get. ii. Draw a flowchart based on your algorithm.",
+        "keywords": [
+          "algorithm",
+          "flowchart",
+          "problem solving",
+          "conditional statements",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "5",
+        "question": "Solve errors in the following C code, update it after correcting the errors and then write down the corrected version. Also, trace the exact expected output. 1. #include <stdio.h> 2. int main[] 3. float x = 50 y = 15 z = 2; 4. x = x + y; 5. y = x / 5; 6. z = z * y; 7. x = x - z; 8. y = y + z; 9. z = x / y; 10. print(\"x = %d, y = %d, z = %d x, y, z\") 11. return 0;",
+        "keywords": [
+          "c programming",
+          "debugging",
+          "syntax errors",
+          "code tracing",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1c",
+        "marks": "5",
+        "question": "Scenario-1: In the Software Engineering Department, all devices are connected through a single central cable that acts as the communication backbone. Data sent from one device travels along the cable and is accessible by all other devices. If the main cable fails, the entire network stops functioning. Scenario-2: In the Business Studies Department, the network is set up to provide local connectivity across a single building. Devices are placed within a close physical range, and they are connected to each other. But this is costly as compared to the other network topologies. Determine the network topology or network type based on the given descriptions for the both scenarios. Provide your reasoning and a diagram for each.",
+        "keywords": [
+          "computer networks",
+          "network topology",
+          "bus topology",
+          "mesh topology",
+          "lan"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "10",
+        "question": "Cristiano Ronaldo is a brand ambassador for a global bank and frequently uses its online banking portal to manage his finances. One afternoon, he logs into his bank account to check his balance and leaves the session active while browsing other websites in another browser tab. During this time, he visits a seemingly harmless sports news website that has been compromised by attackers. Without Ronaldo's knowledge, the malicious website automatically sends a hidden request to the bank's server, instructing it to transfer $10,000 from his account to the attacker's account. Since Ronaldo is already authenticated and his banking session is still active, the bank's server trusts the request and processes the transaction without asking for additional verification or confirmation. As a result, the unauthorized transfer is completed, putting Ronaldo's account and financial information at risk. Detect the type of vulnerability mentioned in the above scenario briefly and explain the steps (at least 5) that Cristiano Ronaldo should follow to prevent such vulnerabilities.",
+        "keywords": [
+          "cybersecurity",
+          "csrf",
+          "cross-site request forgery",
+          "web security",
+          "security vulnerabilities"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "10+10",
+        "question": "A courier company uses an automated system to calculate delivery charges based on a product's weight and the distance to the delivery location. If the product weights 5 kg or less then no extra charge is applied. For weights above 5 kg an additional 10 taka is charged for each kilogram beyond the first 5 kg. Similarly, if the delivery distance is within 5 km, no extra charge is added. For distances greater than 5 km an extra 20 taka is charged for each kilometer beyond the first 5 km. The total delivery charge is the sum of the weight-based and distance-based charges. i. Construct an algorithm to find the total delivery charge ii. Draw a flowchart based on your algorithm",
+        "keywords": [
+          "algorithm",
+          "flowchart",
+          "problem solving",
+          "conditional statements",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "5",
+        "question": "Solve errors in the following C code, update it after correcting the errors and then write down the corrected version. Also, trace the exact expected output. 1. #include <stdio.h> 2. int main() 3. int m = 20 n = 10 o = 1; 4. m = m / 2; 5. n = n + 3; 6. m = m * 4; 7. n = n - 5; 8. o = o + m - n; 9. print(\"Updated values: m = %d, n = %d, o = %d, x, y, z\"); 10. return 0",
+        "keywords": [
+          "c programming",
+          "debugging",
+          "syntax errors",
+          "code tracing",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1c",
+        "marks": "5",
+        "question": "Employee_Info (Primary_Table) (Emp_ID | Emp_Name | Emp_Address | Emp_phone): EMP01 | Mbappe | Mirpur | 01731002100, 01731025121; EMP02 | Neymar | Savar | 01821254458, 01521549115; EMP03 | Haaland | Dhanmondi | 01723457155, 01721007457; EMP04 | Vini jr. | Savar | 01929957555, 01823545571. Determine the problem occurred in the Employee_Info table and illustrate how these issues can be resolved through proper database design.",
+        "keywords": [
+          "database design",
+          "normalization",
+          "first normal form",
+          "multivalued attributes",
+          "relational database"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "10",
+        "question": "A fan-based web application dedicated to Lionel Messi that allows users to submit comments and upload short scripts to customize their profile pages. The system processes user inputs directly without proper validation or filtering. An attacker exploits this weakness by submitting a malicious code disguised as a harmless customization. When the application executes the input, the code runs on the server and alters stored data such as changing Lionel Messi's match statistics and accessing sensitive user information. Detect the type of vulnerability mentioned in the above scenario briefly and explain the steps (at least 5) that website administrators should follow to prevent such vulnerabilities.",
+        "keywords": [
+          "cybersecurity",
+          "code injection",
+          "xss",
+          "web security",
+          "security vulnerabilities"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "15",
+        "question": "Department of Software Engineering is hosting an inter department programming contest. Department wants to build an automated judging system that evaluates each participant's overall performance. For every correct solution, the system adds 100 points, while each wrong submission it deducts 10 points. The system also applies a time penalty of 5 points for exceeding the allowed time. Participants who solve 5 or more problems will receive a bonus of 50 points. Performance Category: If problems solved is greater than or equal to 5 also total time is less than 120 minutes then category is: Excellent; If problems solved is between 3 and 4 then category is: Good; If problems solved is less than 3 then category is: Needs Improvement. So, construct an algorithm to help our department to calculate points and the performance category and then draw a flowchart based on your algorithm.",
+        "keywords": [
+          "algorithm",
+          "flowchart",
+          "problem solving",
+          "conditional statements",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "5",
+        "question": "Solve errors in the following C code, update it after correcting the errors and then write down the corrected version. Also, trace the exact expected output. 1. #include <math.h> 2. int main() 3. int X = 5 Y = 10 Z = 3; 4. x = x + 2; 5. y = y - 2; 6. x = x * 2; 7. y = y / 2; 8. z = z + x - y; 9. print(\"Updated values: x = %d, y = %d, z = %d, x, y, z\"); 10. return 0",
+        "keywords": [
+          "c programming",
+          "debugging",
+          "syntax errors",
+          "code tracing",
+          "programming fundamentals"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1c",
+        "marks": "5",
+        "question": "Mourinho sir is designing a lab for the students of CF Lab course. In this lab, the PCs are connected in a continuous loop so each PC communicates directly with two neighboring PCs. Students send data from one PC to another and observe how it travels through intermediate PCs, learning how information circulates efficiently across the network. In this lab they gained hands-on experience with network reliability and data flow in a controlled environment. Determine the network topology used by Mourinho sir and its advantages-disadvantages with a proper diagram.",
+        "keywords": [
+          "computer networks",
+          "network topology",
+          "ring topology",
+          "network reliability"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1d",
+        "marks": "5",
+        "question": "Employee_Info (Primary_Table) (Emp_ID | Emp_Name | Emp_Address | Emp_phone): EMP01 | Mbappe | Mirpur | 017310; EMP02 | Neymar | Savar | 018212; EMP03 | Haaland | Dhanmondi | 017234; EMP04 | Vini jr. | Savar | 019299. Course_Info (Emp_ID | Course | Batch): EMP01 | CF | 46; EMP02 | CF | 45; EMP03 | English | 46; EMP04 | SRS | 45. Determine the Relational Database and discover different type of keys from the given database table with their characteristics.",
+        "keywords": [
+          "relational database",
+          "database keys",
+          "primary key",
+          "foreign key",
+          "dbms"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "10",
+        "question": "After \"GOAT. Lionel Messi\" won the World Cup a popular sports website created a special page where fans could post congratulatory messages. While checking the page, Messi noticed that one fan's message caused unexpected pop-up behavior on the site even though he didn't click anything unusual indicating that some user-submitted content was not being handled safely. At the same time, Cristiano Ronaldo received a link on social media claiming to take him to a \"Vote for Ronaldo's Comeback\" event. By clicking the link caused an unintended change in his account settings without his permission. Both incidents showed the website administrators that they needed stronger protection to ensure that fan messages could not trigger unwanted actions. Detect the type of vulnerabilities mentioned in the above scenario briefly and explain the steps (at least 5) that website administrators should follow to prevent such vulnerabilities.",
+        "keywords": [
+          "cybersecurity",
+          "xss",
+          "csrf",
+          "web security",
+          "security vulnerabilities"
+        ]
+      }
+    ]
+  },
+  "MAT101": {
+    "course_title": "Mathematics I",
+    "department": "SWE",
+    "questions": [
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "1",
+        "question": "Explain the followings: Bijective Function, it's condition with a suitable example.",
+        "keywords": [
+          "bijective function",
+          "one-to-one function",
+          "onto function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "1",
+        "question": "Explain the followings: Geometrical meaning of differentiation.",
+        "keywords": [
+          "differentiation",
+          "geometrical meaning of differentiation",
+          "derivatives",
+          "slope of tangent"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "1",
+        "question": "Explain the followings: The concept of limits for a real-valued function $f(x)$.",
+        "keywords": [
+          "limits",
+          "real-valued function",
+          "calculus",
+          "limit of a function"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "2",
+        "question": "Compute the domain and range of the following function $g(x) = \\frac{2x+1}{5x+6}$.",
+        "keywords": [
+          "domain and range",
+          "rational function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "3",
+        "question": "Express the following function graphically, and comment about the region which can't be the range from the graph. $f(x) = \\begin{cases} x^2 - 1 & ; x < 0 \\\\ x & ; 0 \\le x < 1 \\\\ \\frac{2}{x} & ; x \\ge 1 \\end{cases}$",
+        "keywords": [
+          "piecewise function",
+          "graph of function",
+          "range",
+          "functions"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2c",
+        "marks": "2",
+        "question": "Express the following absolute value function into a piecewise function $f(x) = |x - 1| + |2x + 1| + |x|$.",
+        "keywords": [
+          "absolute value function",
+          "piecewise function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3a",
+        "marks": "3",
+        "question": "Compute the continuity of the following function at $x = \\frac{\\pi}{2}$, $f(x) = \\begin{cases} 1 + \\sin x & ; x < \\frac{\\pi}{2} \\\\ 2 + \\left(x - \\frac{\\pi}{2}\\right)^2 & ; x \\ge \\frac{\\pi}{2} \\end{cases}$",
+        "keywords": [
+          "continuity",
+          "piecewise function",
+          "limits",
+          "trigonometric function"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3b",
+        "marks": "3",
+        "question": "Compute $\\frac{dy}{dx}$ for $(\\cos x)^y = (\\sin y)^x$.",
+        "keywords": [
+          "logarithmic differentiation",
+          "implicit differentiation",
+          "derivatives",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3c",
+        "marks": "3",
+        "question": "Compute $\\frac{dy}{dx}$ for $y = x^x + (\\sin x)^{\\ln\\sqrt{x}}$.",
+        "keywords": [
+          "logarithmic differentiation",
+          "derivatives",
+          "differentiation",
+          "exponential functions"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3d",
+        "marks": "3",
+        "question": "Compute the derivative of $x^{\\ln\\sqrt{a^{\\cos^{-1} x}}} + a^{2^x}$ with respect to $\\cot^{-1} \\frac{x}{\\sqrt{1-x^2}}$.",
+        "keywords": [
+          "differentiation with respect to another function",
+          "inverse trigonometric functions",
+          "logarithmic differentiation",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3e",
+        "marks": "3",
+        "question": "If $y = (ax + b)^n$ then calculate $y_n$, $y_s$, and $y_p$ where, $s < n$ and $p > n$.",
+        "keywords": [
+          "successive differentiation",
+          "nth derivative",
+          "higher order derivatives",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "1",
+        "question": "Explain the followings: Function with a suitable example.",
+        "keywords": [
+          "function",
+          "definition of function",
+          "domain and range",
+          "functions"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "1",
+        "question": "Explain the followings: Geometrical meaning of differentiation.",
+        "keywords": [
+          "differentiation",
+          "geometrical meaning of differentiation",
+          "derivatives",
+          "slope of tangent"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "1",
+        "question": "Explain the followings: Concept of homogeneous function.",
+        "keywords": [
+          "homogeneous function",
+          "euler's theorem",
+          "multivariable calculus",
+          "functions"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "2",
+        "question": "Compute the domain and range of the following function $f(x) = \\sqrt{3x + 10}$.",
+        "keywords": [
+          "domain and range",
+          "radical function",
+          "square root function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "3",
+        "question": "Express the following function graphically, and comment about its domain and range from the graph. $f(x) = \\begin{cases} x^2 - 1 & ; x < -1 \\\\ -\\sqrt{1 - x^2} & ; -1 \\le x < 1 \\\\ x & ; x \\ge 1 \\end{cases}$",
+        "keywords": [
+          "piecewise function",
+          "graph of function",
+          "domain and range",
+          "functions"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2c",
+        "marks": "2",
+        "question": "Express the following absolute value function into a piecewise function $f(x) = |2x + 1| - |x - 5| + |x|$.",
+        "keywords": [
+          "absolute value function",
+          "piecewise function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3a",
+        "marks": "3",
+        "question": "Compute $\\frac{dy}{dx}$ for $y = (\\tan x)^{\\cot x}$.",
+        "keywords": [
+          "logarithmic differentiation",
+          "derivatives",
+          "trigonometric functions",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3b",
+        "marks": "3",
+        "question": "Compute the derivative of $y = \\sin(\\ln x) e^{\\cos x}$.",
+        "keywords": [
+          "product rule",
+          "chain rule",
+          "derivatives",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3c",
+        "marks": "3",
+        "question": "Compute the derivative of $x^{\\ln\\sqrt{e^{\\cos^{-1} x}}} + e^{2^x}$ with respect to $\\tan^{-1} \\frac{x}{\\sqrt{1-x^2}}$.",
+        "keywords": [
+          "differentiation with respect to another function",
+          "inverse trigonometric functions",
+          "logarithmic differentiation",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3d",
+        "marks": "3",
+        "question": "If $y = \\frac{1}{a^n x + b^n}$ then calculate the $n$-th derivative of $y$, also compute $y_{12}$.",
+        "keywords": [
+          "successive differentiation",
+          "nth derivative",
+          "higher order derivatives",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3e",
+        "marks": "3",
+        "question": "If $u = \\cos^{-1}\\left(\\frac{x+y}{\\sqrt{x}+\\sqrt{y}}\\right)$ then show that $x\\frac{\\partial u}{\\partial x} + y\\frac{\\partial u}{\\partial y} + \\frac{1}{2}\\cot u = 0$.",
+        "keywords": [
+          "euler's theorem",
+          "homogeneous function",
+          "partial differentiation",
+          "partial derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "1",
+        "marks": "2",
+        "question": "Discuss the following terms with suitable example: (i) One-One Function. (ii) Surjective Function.",
+        "keywords": [
+          "one-one function",
+          "injective function",
+          "surjective function",
+          "onto function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "2",
+        "marks": "3",
+        "question": "Compute the domain and range of the following function: $f(x) = 2 - \\ln(x)$.",
+        "keywords": [
+          "domain and range",
+          "logarithmic function",
+          "functions"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "3",
+        "marks": "5",
+        "question": "Given the piece-wise function $g(x)$: $g(x) = \\begin{cases} 2 + x & \\text{when } x < 0 \\\\ x^2 + 2 & \\text{when } 0 \\le x \\le 1 \\\\ 2x + 1 & \\text{when } x > 1 \\end{cases}$ Estimate the continuity and differentiability of $g(x)$ at $x = 0$ and $x = 1$.",
+        "keywords": [
+          "continuity",
+          "differentiability",
+          "piecewise function",
+          "limits"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "4a",
+        "marks": "4",
+        "question": "Derive the value of $\\frac{dy}{dx}$ for $y = \\tan[\\ln\\{\\sin(e^{x^2})\\}]$.",
+        "keywords": [
+          "chain rule",
+          "composite function",
+          "derivatives",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "4b",
+        "marks": "4",
+        "question": "An experimental drone taxi is designed to fly a specific curved path from DIU academic building-4 to a landing pad in academic building-1. The drone's progress is tracked by a central navigation beacon, which records its position using a sweep angle $\\theta$ (in radians). The distance, $S$, in kilometers, that the drone has traveled along its path is given by the function $S = e^{\\ln(\\cos^{-1}(\\cos(10^\\theta)))}$. The time, $t$, in minutes, taken to reach that point in its journey is given by the function $t = \\sin \\theta + 2$. Determine the instantaneous velocity of the drone taxi, in kilometers per minute.",
+        "keywords": [
+          "parametric differentiation",
+          "instantaneous velocity",
+          "rate of change",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "5a",
+        "marks": "4",
+        "question": "Calculate the $n$-th derivative of $y = \\ln(ax + b)^k$.",
+        "keywords": [
+          "successive differentiation",
+          "nth derivative",
+          "logarithmic function",
+          "higher order derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Midterm",
+        "q_no": "5b",
+        "marks": "3",
+        "question": "If $u(x, y) = \\ln(x^2 + y^2)$, then, derive the value of $\\frac{\\partial^2 u}{\\partial y^2} + \\frac{\\partial^2 u}{\\partial x^2}$.",
+        "keywords": [
+          "partial differentiation",
+          "laplace equation",
+          "second order partial derivatives",
+          "multivariable calculus"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "2",
+        "question": "Explain the following terms: Geometrical Concept of Critical Point.",
+        "keywords": [
+          "critical point",
+          "geometrical concept",
+          "extrema",
+          "differentiation"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "2",
+        "question": "Explain the following terms: Geometrical Concept of Integration.",
+        "keywords": [
+          "integration",
+          "geometrical concept of integration",
+          "area under curve",
+          "definite integral"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "Compute the maximum/minimum value of the following function $f(x) = \\frac{\\log x}{x}$.",
+        "keywords": [
+          "maxima and minima",
+          "extrema",
+          "optimization",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "4",
+        "question": "A garden is to be laid out in a rectangular area and protected by a chicken wire fence. Compute is the largest possible area of the garden if only 100 running feet of chicken wire is available for the fence.",
+        "keywords": [
+          "optimization",
+          "maxima and minima",
+          "applications of derivatives",
+          "area optimization"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2c",
+        "marks": "4",
+        "question": "Compute the critical points of the following function. Identify the intervals on which $y$ is increasing and decreasing, concave up and concave down. Also find the inflection points, if any, of the above function. $y = 3x^4 + 4x^3 - 12x^2 - 2$",
+        "keywords": [
+          "critical points",
+          "increasing and decreasing",
+          "concavity",
+          "inflection points",
+          "curve sketching"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int \\sin^4 x \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "trigonometric integration",
+          "reduction formula",
+          "integration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{1}^{e} \\frac{(x+1)(\\ln x + x)^3}{x} \\, dx$",
+        "keywords": [
+          "definite integral",
+          "integration by substitution",
+          "logarithmic integration",
+          "integration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{0}^{1-x} \\int_{0}^{2-x} xy \\, dx \\, dy$",
+        "keywords": [
+          "double integral",
+          "multiple integration",
+          "iterated integral",
+          "integration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3d",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{0}^{\\pi} x \\sin^6 x \\cos^4 x \\, dx$",
+        "keywords": [
+          "definite integral",
+          "trigonometric integration",
+          "wallis formula",
+          "properties of definite integrals"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3e",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int \\frac{\\tan x}{\\sec x + \\tan x} \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "trigonometric integration",
+          "integration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "4a",
+        "marks": "5",
+        "question": "Identify the area of the circle $x^2 + y^2 = 25$.",
+        "keywords": [
+          "area under curve",
+          "area of circle",
+          "applications of integration",
+          "definite integral"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "4b",
+        "marks": "5",
+        "question": "Identify the area enclosed between the circle $x^2 + y^2 = 8x$ and the curve $y = 2\\sqrt{x}$.",
+        "keywords": [
+          "area between curves",
+          "applications of integration",
+          "circle and parabola",
+          "definite integral"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "1",
+        "question": "Briefly explain the following terms: Condition for a maximum point of a function.",
+        "keywords": [
+          "maximum point",
+          "maxima and minima",
+          "second derivative test",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "1",
+        "question": "Briefly explain the following terms: Conditions for critical point(s) and inflection point(s).",
+        "keywords": [
+          "critical points",
+          "inflection points",
+          "concavity",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "8",
+        "question": "Compute the extremum value(s), by mentioning all the critical points of the polynomial function: $y = x^5 - 4x^4 + 4x^3$.",
+        "keywords": [
+          "extrema",
+          "critical points",
+          "maxima and minima",
+          "polynomial function"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "Imagine you are writing a script to monitor a server's network usage. During an update, the download speed fluctuates according to the function $f(t) = 3 + 2t^2$ (in MB/s), where $t$ is the time in seconds. Interpret this rate function using a definite integral to find the exact total data (in Megabytes) downloaded during the first 15 seconds.",
+        "keywords": [
+          "definite integral",
+          "applications of integration",
+          "rate of change",
+          "accumulation"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "3",
+        "question": "Evaluate the following Integrals by applying appropriate Integration techniques: $\\int \\frac{\\tan^{-1} x}{1 + x^2} \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "integration by substitution",
+          "inverse trigonometric functions",
+          "integration"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "3",
+        "question": "Evaluate the following Integrals by applying appropriate Integration techniques: $\\int x^2 \\sin x \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "integration by parts",
+          "trigonometric integration",
+          "integration"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "4",
+        "question": "Evaluate the following Integrals by applying appropriate Integration techniques: $\\int_{0}^{\\frac{\\pi}{2}} \\cos^4 x \\sin^8 x \\, dx$",
+        "keywords": [
+          "definite integral",
+          "wallis formula",
+          "beta gamma function",
+          "trigonometric integration"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3d",
+        "marks": "5",
+        "question": "Evaluate the following Integrals by applying appropriate Integration techniques: $\\int_{1}^{2} \\int_{x^2}^{2x} (4y - 2x) \\, dy \\, dx$",
+        "keywords": [
+          "double integral",
+          "multiple integration",
+          "iterated integral",
+          "integration"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "4a",
+        "marks": "6",
+        "question": "Assume you are programming a 2D space simulation. A planet is centered at the origin $(0, 0)$, and a satellite's elliptical orbit is defined by the equation $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$. To define the simulation's rendering bounds, the engine must calculate the enclosed space. Using integration, compute the exact area bounded by tis orbit.",
+        "keywords": [
+          "area of ellipse",
+          "applications of integration",
+          "area under curve",
+          "definite integral"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "4b",
+        "marks": "4",
+        "question": "Calculate the area of the enclosed by the curve $y = x^2$ and the $x$-axis evaluating the limit from $x = -3$ to $x = 3$ with proper justification.",
+        "keywords": [
+          "area under curve",
+          "applications of integration",
+          "definite integral",
+          "parabola"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "2.5",
+        "question": "Explain the following terms: Condition of a function to have maximum & minimum values.",
+        "keywords": [
+          "maxima and minima",
+          "extrema",
+          "derivative test",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "1b",
+        "marks": "2.5",
+        "question": "Explain the following terms: Condition of a function to have inflection point.",
+        "keywords": [
+          "inflection point",
+          "concavity",
+          "second derivative",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "2",
+        "marks": "10",
+        "question": "Compute the maximum and minimum values of $y = x^6 - 12x^5 + 36x^4 + 4$. Also, identify the critical points and inflection points (if any), of the above function.",
+        "keywords": [
+          "maxima and minima",
+          "critical points",
+          "inflection points",
+          "curve sketching",
+          "derivatives"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int \\frac{(1+x)e^x}{\\cos^2(xe^x)} \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "integration by substitution",
+          "trigonometric integration",
+          "integration"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int \\sin^4 x \\, dx$",
+        "keywords": [
+          "indefinite integral",
+          "trigonometric integration",
+          "reduction formula",
+          "integration"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{0}^{\\frac{\\pi}{2}} \\sin 2x \\sin x \\, dx$",
+        "keywords": [
+          "definite integral",
+          "trigonometric integration",
+          "product to sum",
+          "integration"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "3d",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{0}^{2} \\int_{0}^{z} \\int_{0}^{x\\sqrt{3}} \\frac{x}{x^2 + y^2} \\, dy \\, dx \\, dz$",
+        "keywords": [
+          "triple integral",
+          "multiple integration",
+          "iterated integral",
+          "integration"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "3e",
+        "marks": "3",
+        "question": "Calculate the followings: $\\int_{0}^{1} x^4 (1 - x)^{\\frac{3}{2}} \\, dx$",
+        "keywords": [
+          "definite integral",
+          "beta function",
+          "gamma function",
+          "integration"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "4a",
+        "marks": "6",
+        "question": "Calculate the area of the circle $x^2 + y^2 = a^2$.",
+        "keywords": [
+          "area of circle",
+          "area under curve",
+          "applications of integration",
+          "definite integral"
+        ]
+      },
+      {
+        "batch": "252",
+        "exam": "Final",
+        "q_no": "4b",
+        "marks": "4",
+        "question": "Calculate the area of the region enclosed by the curve $y^2 = 4ax$ from $x = 0$ and $x = a$.",
+        "keywords": [
+          "area under curve",
+          "parabola",
+          "applications of integration",
+          "definite integral"
+        ]
+      }
+    ]
+  },
+  "PHY101": {
+    "course_title": "Physics-I",
+    "department": "SWE",
+    "questions": [
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "2.5",
+        "question": "In a computer lab, a technician pushes a heavy server rack across the floor. Draw and describe a graph that represents the relationship between applied force and friction.",
+        "keywords": [
+          "applied force",
+          "friction",
+          "graph",
+          "static friction",
+          "kinetic friction"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "2.5",
+        "question": "In a robotics project, students observe waves travelling through air and along a stretched string. Identify and describe the basic differences between longitudinal and transverse waves with suitable examples and figures.",
+        "keywords": [
+          "waves",
+          "longitudinal waves",
+          "transverse waves",
+          "wave motion"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "During a vibration test of a cable in a student project, two identical progressive waves of amplitude $A$, angular frequency $\\omega$ and wavelength $\\lambda$ travel in opposite directions along the same cable. Estimate the equation of the resulting standing wave and compute the conditions for the positions of nodes and antinodes.",
+        "keywords": [
+          "standing wave",
+          "progressive waves",
+          "superposition",
+          "nodes",
+          "antinodes"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "A group of SWE students is preparing a projectile-motion simulation for a game. Approximate the expressions for different parameters (trajectory, range, maximum height) involved in projectile motion. Predict the launch angle for which the maximum height of a projectile is equal to its horizontal range.",
+        "keywords": [
+          "projectile motion",
+          "trajectory",
+          "range",
+          "maximum height",
+          "launch angle"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "In a game physics simulation, a ball is thrown from the ground with a speed of $30\\text{ m/s}$ at an angle of $45^\\circ$ above the horizontal. Take $g = 9.8\\text{ m/s}^2$ and neglect air resistance. Calculate: (i) The time at which the ball reach $10\\text{ m}$, once going up and once coming down? (ii) The speed of the ball at each of the two points? (iii) The direction of the velocity at each point, measured from the horizontal? (iv) The horizontal distance between the two points?",
+        "keywords": [
+          "projectile motion",
+          "velocity",
+          "time of flight",
+          "horizontal distance",
+          "kinematics"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "During a robotics lab test, a block of mass $m = 200\\text{ g}$ moving with a speed $v = 20\\text{ m/s}$ collides inelastically with a block of mass $M = 500\\text{ g}$, initially at rest, that is attached to a spring of spring constant $k = 280\\text{ N/m}$. The other end of the spring is fixed to a wall. Ignore friction. Calculate: (i) The speed of the system of the two blocks after the collision (ii) The amplitude of oscillation of the two blocks. (iii) The time period and the total energy of the oscillating system.",
+        "keywords": [
+          "inelastic collision",
+          "shm",
+          "spring-mass",
+          "amplitude",
+          "time period",
+          "total energy"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "2.5",
+        "question": "Draw and describe a graph that represents the relationship between force and friction.",
+        "keywords": [
+          "force",
+          "friction",
+          "graph",
+          "static friction",
+          "kinetic friction"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "2.5",
+        "question": "Describe the different types of acceleration that occur in circular motion.",
+        "keywords": [
+          "circular motion",
+          "acceleration",
+          "centripetal acceleration",
+          "tangential acceleration"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "Starting from the equation of motion of a particle in SHM, estimate that the total energy is constant and proportional to the square of the amplitude.",
+        "keywords": [
+          "shm",
+          "simple harmonic motion",
+          "equation of motion",
+          "total energy",
+          "amplitude"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "Approximate the expressions for different parameters (trajectory; range, maximum height) involved in a projectile motion. Predict that for $\\theta = 75.96^\\circ$, the maximum height of a projectile is equal to its horizontal range.",
+        "keywords": [
+          "projectile motion",
+          "trajectory",
+          "range",
+          "maximum height",
+          "launch angle"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "A spring-mass system: $m = 200\\text{ g}$, $k = 50\\text{ N/m}$, pulled $A = 5\\text{ cm}$ from equilibrium, released from rest. Calculate: (i) The equation of motion and the time period. (ii) The velocity at displacement $3\\text{ cm}$. (iii) The total mechanical energy of the system.",
+        "keywords": [
+          "shm",
+          "simple harmonic motion",
+          "spring-mass",
+          "time period",
+          "mechanical energy"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Midterm",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "A ball is thrown from the top of a building $60\\text{ m}$ high with an initial speed of $25\\text{ m/s}$ at an angle of $35^\\circ$ above the horizontal. Calculate: (i) The time taken for the ball to reach the ground. (ii) The horizontal range from the base of the building. (iii) Find the position $(x, y)$ and speed of the ball at $t = 1.5\\text{ sec}$.",
+        "keywords": [
+          "projectile motion",
+          "time of flight",
+          "horizontal range",
+          "position",
+          "velocity"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1a",
+        "marks": "1.5",
+        "question": "Define centripetal acceleration and tangential acceleration with a figure.",
+        "keywords": [
+          "circular motion",
+          "centripetal acceleration",
+          "tangential acceleration"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1b",
+        "marks": "2",
+        "question": "Draw and describe a graph that represents the relationship between applied and frictional force.",
+        "keywords": [
+          "applied force",
+          "frictional force",
+          "friction",
+          "graph"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "1c",
+        "marks": "1.5",
+        "question": "Compare a wave and an oscillation.",
+        "keywords": [
+          "wave",
+          "oscillation",
+          "periodic motion",
+          "wave motion"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2a",
+        "marks": "3",
+        "question": "Construct the second-order differential equation of SHM of a particle executing circular motion.",
+        "keywords": [
+          "shm",
+          "simple harmonic motion",
+          "differential equation",
+          "circular motion"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2b",
+        "marks": "3",
+        "question": "Estimate the mathematical expression for a standing wave.",
+        "keywords": [
+          "standing wave",
+          "wave equation",
+          "superposition",
+          "waves"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "2c",
+        "marks": "4",
+        "question": "Explain and express the projectile-motion parameters: trajectory equation, range, and maximum height and describe what each parameter means in the context of projectile motion.",
+        "keywords": [
+          "projectile motion",
+          "trajectory equation",
+          "range",
+          "maximum height"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "A $4\\text{ kg}$ block slides down an inclined surface with an angle of $30^\\circ$ to the horizontal. Starting from rest, it covers $8\\text{ m}$ in the first two seconds. (i) Calculate the coefficient of kinetic friction. (ii) If the block is pushed down with an additional force of $4\\text{ N}$, compute the distance after $2$ seconds?",
+        "keywords": [
+          "inclined plane",
+          "kinetic friction",
+          "newton's laws",
+          "acceleration",
+          "kinematics"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Midterm",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "[Figure: A ball is thrown at $30\\text{ ms}^{-1}$ at an angle of $30^\\circ$ above the horizontal toward a wall of height $10\\text{ m}$ located at a horizontal distance of $50\\text{ m}$.] (i) Compute the time required to reach the plane of the wall. (ii) Determine (using projectile-motion equations) whether the ball will pass the wall. Show the calculation of the ball's height at the wall's position and compare it with $10\\text{ m}$.",
+        "keywords": [
+          "projectile motion",
+          "trajectory",
+          "time of flight",
+          "height",
+          "kinematics"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "5+5",
+        "question": "Describe the following terms: (i) Nuclear fission in the Rooppur nuclear power plant (ii) Photoelectric effect",
+        "keywords": [
+          "nuclear fission",
+          "nuclear power",
+          "photoelectric effect",
+          "modern physics"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "Explain how attosecond LASER pulses can be used to study electron motion in a solar cell and how this knowledge may help improve its efficiency.",
+        "keywords": [
+          "laser",
+          "attosecond pulses",
+          "electron motion",
+          "solar cell",
+          "efficiency"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "When sunlight passes through two tiny holes or gaps, we see light and dark lines on the wall. Estimate the intensity of the bright and dark fringes formed in Young's double-slit experiment.",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "fringe intensity",
+          "bright and dark fringes"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "2c",
+        "marks": "5",
+        "question": "Elaborate with a supporting diagram how Brewster's angle, Malus's law, and specific rotation relate to light behavior, and compare how their applications differ from the light control mechanisms used in polaroid sunglasses.",
+        "keywords": [
+          "polarization",
+          "brewster's angle",
+          "malus's law",
+          "specific rotation",
+          "polaroid"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "7.5",
+        "question": "In an interference experiment using two narrow slits illuminated by a monochromatic light source, the separation between the centers of two consecutive bright fringes observed on a screen is found to be $0.55\\text{ mm}$. The screen is placed $65\\text{ cm}$ away from the slits. The light used has a frequency of $6.2 \\times 10^{14}\\text{ Hz}$. (i) Calculate the separation between the slit. (ii) If the slit separation is now doubled while keeping the wavelength and screen distance unchanged, compute the new fringe width. (iii) Determine the position of the 4th bright fringe in both the original and the modified setup, and compare the two results. (iv) Predict the total number of bright fringes that can be observed within a $12\\text{ mm}$ width of the screen, centered on the central maximum.",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "fringe width",
+          "slit separation",
+          "bright fringes"
+        ]
+      },
+      {
+        "batch": "262",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "7.5",
+        "question": "A beam of light of wavelength $2.8 \\times 10^{-7}\\text{ m}$ is incident on a metallic plate of Zinc. The stopping potential is found to be $3.1\\text{ V}$. (i) Calculate the maximum velocity of photo electron in both Joules and eV. (ii) Calculate the value of work function and threshold frequency. (iii) If the wavelength of incident light is modified to $3.2 \\times 10^{-7}\\text{ m}$, predict the new stopping potential and justify whether photoemission will still occur.",
+        "keywords": [
+          "photoelectric effect",
+          "stopping potential",
+          "work function",
+          "threshold frequency",
+          "photoelectron"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "5+2+3",
+        "question": "Describe the following terms: (i) LASER (ii) Total internal reflection. (iii) Satellite navigation systems.",
+        "keywords": [
+          "laser",
+          "total internal reflection",
+          "optics",
+          "satellite navigation systems"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "Interpret the principles of the photoelectric effect, using relevant equations and diagrams to explain its role in demonstrating the particle nature of light, such as in solar panels.",
+        "keywords": [
+          "photoelectric effect",
+          "particle nature of light",
+          "photons",
+          "solar panels"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "When sunlight passes through two tiny holes or gaps, we see light and dark lines on the wall. Estimate the intensity of the bright and dark fringes formed in Young's double-slit experiment.",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "fringe intensity",
+          "bright and dark fringes"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "2c",
+        "marks": "5",
+        "question": "Describe with a supporting diagram how Brewster's angle, Malus's law, and specific rotation relate to light behavior, and compare how their applications differ from the light control mechanisms used in polaroid sunglasses.",
+        "keywords": [
+          "polarization",
+          "brewster's angle",
+          "malus's law",
+          "specific rotation",
+          "polaroid"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "7.5",
+        "question": "The distance between the centers of two consecutive bright fringes in Young's experiment is $0.60\\text{ mm}$. The distance of the screen from the slit is $70\\text{ cm}$. The frequency of the light is $6 \\times 10^{14}\\text{ Hz}$. (i) Calculate the separation between the slit. (ii) Estimate the distance of $7^{\\text{th}}$ bright and dark fringes respectively from the central bright fringe? (iii) At $21\\text{ mm}$ distance from the central bright fringe, predict the nature of interference? Constructive or destructive?",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "fringe width",
+          "constructive interference",
+          "destructive interference"
+        ]
+      },
+      {
+        "batch": "261",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "7.5",
+        "question": "A light beam of $3.5 \\times 10^{-7}\\text{ m}$ wavelength is incident on a metallic plate of Nickel. The value of stopping potential found $3.8\\text{ V}$. (i) Calculate the maximum velocity of photo electron. (ii) Calculate the value of work function and threshold frequency. (iii) Examine whether red light can generate photoelectric current on that surface or not? (wavelength of red light is $730\\text{ nm}$)",
+        "keywords": [
+          "photoelectric effect",
+          "stopping potential",
+          "work function",
+          "threshold frequency",
+          "photoelectric current"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "1a",
+        "marks": "5+5",
+        "question": "Describe the following terms: (a) Coherent light source and types of light interference (b) LASER",
+        "keywords": [
+          "coherent light",
+          "light interference",
+          "laser",
+          "optics"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2a",
+        "marks": "5",
+        "question": "Using the example of light from a point source (like a bulb), elaborate the concept of a wavefront using Huygen's principle. Explain how it is formed and represent it with a suitable labeled diagram.",
+        "keywords": [
+          "wavefront",
+          "huygens' principle",
+          "wave optics",
+          "point source"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2b",
+        "marks": "5",
+        "question": "When sunlight passes through two tiny holes or gaps, we see light and dark lines on the wall. Estimate the intensity of the bright and dark fringes formed, and compute how changing the distance between the slits affects the spacing between the fringes in Young's double-slit experiment.",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "fringe intensity",
+          "fringe spacing"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "2c",
+        "marks": "5",
+        "question": "Interpret the principles of the photoelectric effect, using relevant equations and diagrams to explain its role in demonstrating the particle nature of light such as in solar panels.",
+        "keywords": [
+          "photoelectric effect",
+          "particle nature of light",
+          "photons",
+          "solar panels"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3a",
+        "marks": "5",
+        "question": "The distance between the centers of two consecutive bright fringes in Young's experiment is $0.75\\text{ mm}$. The distance of the screen from the slit is $68\\text{ cm}$. The frequency of the light is $1.2 \\times 10^{10}\\text{ Hz}$. Compute: (i) The separation between the slit. (ii) The width of dark fringes. (iii) The distance of $5^{\\text{th}}$ bright and dark fringes respectively from the central bright fringe.",
+        "keywords": [
+          "interference",
+          "young's double-slit experiment",
+          "slit separation",
+          "fringe width",
+          "bright and dark fringes"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3b",
+        "marks": "5",
+        "question": "A light beam of $3.2 \\times 10^{-7}\\text{ m}$ wavelength is incident on a metallic plate of Nickel. The value of stopping potential found $3.6\\text{ V}$. Estimate: (i) The maximum velocity of photo electron. (ii) The energy of incident light in keV. (iii) The value of work function and threshold frequency.",
+        "keywords": [
+          "photoelectric effect",
+          "stopping potential",
+          "photon energy",
+          "work function",
+          "threshold frequency"
+        ]
+      },
+      {
+        "batch": "253",
+        "exam": "Final",
+        "q_no": "3c",
+        "marks": "5",
+        "question": "A monochromatic light beam in air is incident on a glass surface with refractive index $1.5$. The light is adjusted to strike the surface at Brewster's angle. This reflected beam then passes through a polarizer and a $20\\text{ cm}$ sample to be filled with $10\\%$ sugar solution which turned through $25^\\circ$ and incident on analyzer. Calculate: (i) The Brewster angle. (ii) The intensity after the second polarizer. (iii) The analyzer angle relative to the first polarizer that would give zero transmission.",
+        "keywords": [
+          "polarization",
+          "brewster's angle",
+          "malus's law",
+          "optical rotation",
+          "polarizer"
+        ]
+      }
+    ]
+  }
+}
