@@ -790,6 +790,43 @@
             color: var(--ink);
         }
 
+        /* Footer Credit Box */
+        .site-footer {
+            margin-top: 1.15rem;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 0.9rem 1.2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 0.65rem;
+            flex-wrap: wrap;
+            font-size: 0.84rem;
+            color: var(--muted);
+        }
+
+        .site-footer strong {
+            color: var(--ink);
+        }
+
+        .footer-meta {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-pill {
+            font-size: 0.76rem;
+            font-weight: 600;
+            color: var(--accent);
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            padding: 0.16rem 0.52rem;
+            border-radius: 6px;
+        }
+
         @media (max-width: 560px) {
             body {
                 padding: 1.15rem 0.75rem 2.5rem;
@@ -917,6 +954,13 @@
                 </details>
             </section>
         </main>
+        <footer class="site-footer">
+            <span>Built by <strong>Md. Tamjid Islam Taufique</strong></span>
+            <div class="footer-meta">
+                <span class="footer-pill">ID: 262-35-065</span>
+                <span class="footer-pill">Dept: SWE</span>
+            </div>
+        </footer>
     </div>
 
     <script>
