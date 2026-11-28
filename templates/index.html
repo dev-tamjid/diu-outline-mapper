@@ -273,6 +273,8 @@
             border: 1px solid var(--border);
             border-radius: 12px;
             padding: 1.1rem;
+            max-width: 100%;
+            overflow: hidden;
         }
 
         .file-row {
@@ -285,6 +287,9 @@
             background: var(--surface);
             border: 1px dashed var(--border-hover);
             border-radius: 10px;
+            max-width: 100%;
+            overflow: hidden;
+            transition: border-color 0.15s ease, background-color 0.15s ease;
         }
 
         .file-row.drag-over {
@@ -294,9 +299,12 @@
 
         input[type="file"] {
             font: inherit;
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             color: var(--muted);
+            width: 100%;
             max-width: 100%;
+            min-width: 0;
+            flex: 1 1 200px;
             cursor: pointer;
         }
 
@@ -857,27 +865,24 @@
                 <div class="input-box">
                     <label for="outline-file">Drag &amp; Drop or Upload Course Outline (.docx or .pdf, max 5 MB)</label>
                     <div id="drop-zone" class="file-row">
-                        <label for="outline-file">Upload Course Outline (.docx or .pdf, max 5 MB)</label>
-                        <div class="file-row">
-                            <input type="file" id="outline-file" accept=".docx,.doc,.pdf" />
-                            <button type="button" id="clear-file-btn" class="clear-btn" hidden>Clear file</button>
-                        </div>
-                        <p id="file-note" class="file-note" hidden>
-                            Selected file will be scanned instead of the text box below.
-                        </p>
-
-                        <div class="divider">or paste outline text</div>
-
-                        <label for="outline-text">Course Outline Text</label>
-                        <textarea id="outline-text"
-                            placeholder="Paste your course outline here (weekly schedule, syllabus topics, or course objectives)..."></textarea>
+                        <input type="file" id="outline-file" accept=".docx,.doc,.pdf" />
+                        <button type="button" id="clear-file-btn" class="clear-btn" hidden>Clear file</button>
                     </div>
+                    <p id="file-note" class="file-note" hidden>
+                        Selected file will be scanned instead of the text box below.
+                    </p>
 
-                    <div class="form-actions">
-                        <button type="submit" id="submit-btn" class="primary-btn">Map Topics</button>
-                        <span class="helper-hint">Reads paragraphs &amp; weekly tables; skips dates and exam
-                            markers.</span>
-                    </div>
+                    <div class="divider">or paste outline text</div>
+
+                    <label for="outline-text">Course Outline Text</label>
+                    <textarea id="outline-text"
+                        placeholder="Paste your course outline here (weekly schedule, syllabus topics, or course objectives)..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="primary-btn">Map Topics</button>
+                    <span class="helper-hint">Reads paragraphs &amp; weekly tables; skips dates and exam markers.</span>
+                </div>
             </form>
 
             <div id="status" class="status" role="status" aria-live="polite"></div>
