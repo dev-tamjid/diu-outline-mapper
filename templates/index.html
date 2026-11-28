@@ -67,7 +67,7 @@
         }
 
         .container {
-            max-width: 760px;
+            max-width: 780px;
             margin: 0 auto;
         }
 
@@ -213,12 +213,34 @@
             letter-spacing: 0.06em;
             color: var(--muted);
             font-weight: 600;
-            margin-bottom: 0.15rem;
+            margin-bottom: 0.2rem;
         }
 
         .coverage-item strong {
-            font-size: 0.92rem;
+            font-size: 0.91rem;
             color: var(--ink);
+        }
+
+        .about-courses {
+            list-style: none;
+            margin: 0.75rem 0 0;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 0.45rem;
+        }
+
+        .about-courses li {
+            font-size: 0.85rem;
+            color: var(--muted);
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 7px;
+            padding: 0.4rem 0.65rem;
+        }
+
+        .about-courses strong {
+            color: var(--accent);
         }
 
         /* Main Workspace Card */
@@ -263,6 +285,11 @@
             background: var(--surface);
             border: 1px dashed var(--border-hover);
             border-radius: 10px;
+        }
+
+        .file-row.drag-over {
+            border-color: var(--accent);
+            background: var(--accent-tint);
         }
 
         input[type="file"] {
@@ -448,26 +475,112 @@
             border-top: 1px solid var(--border);
         }
 
+        /* Course Info Card */
+        .course-card {
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-left: 3px solid var(--accent);
+            border-radius: 12px;
+            padding: 1.1rem 1.25rem;
+            margin-bottom: 1.35rem;
+        }
+
+        .course-meta {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 0.55rem;
+        }
+
+        .course-pill {
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            padding: 0.2rem 0.58rem;
+            border-radius: 6px;
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            color: var(--accent);
+        }
+
+        .course-pill.muted {
+            background: var(--surface);
+            border-color: var(--border);
+            color: var(--muted);
+            text-transform: none;
+            letter-spacing: 0;
+            font-weight: 600;
+        }
+
+        .course-card h2 {
+            margin: 0 0 0.35rem;
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.015em;
+            color: var(--ink);
+        }
+
+        .course-card p {
+            margin: 0;
+            font-size: 0.92rem;
+            color: var(--muted);
+        }
+
         .results-header {
             display: flex;
             justify-content: space-between;
-            align-items: baseline;
+            align-items: center;
             gap: 0.75rem;
-            margin-bottom: 1rem;
+            margin-bottom: 0.95rem;
             flex-wrap: wrap;
         }
 
-        .results-header h2 {
+        .results-title-group h3 {
             margin: 0;
-            font-size: 1.05rem;
+            font-size: 1.03rem;
             font-weight: 700;
             letter-spacing: -0.01em;
         }
 
         .ai-note {
-            margin: 0;
-            font-size: 0.84rem;
+            margin: 0.15rem 0 0;
+            font-size: 0.83rem;
             color: var(--muted);
+        }
+
+        /* All / Exam Filter Toggle */
+        .filter-group {
+            display: inline-flex;
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 0.2rem;
+            gap: 0.2rem;
+        }
+
+        .filter-group[hidden] {
+            display: none;
+        }
+
+        .filter-btn {
+            background: transparent;
+            border: none;
+            color: var(--muted);
+            font: inherit;
+            font-size: 0.81rem;
+            font-weight: 600;
+            padding: 0.32rem 0.7rem;
+            border-radius: 7px;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease;
+        }
+
+        .filter-btn.active {
+            background: var(--accent-tint);
+            color: var(--accent);
+            border: 1px solid var(--accent-tint-border);
         }
 
         .topic-list {
@@ -484,6 +597,14 @@
             overflow: hidden;
             background: var(--surface);
             transition: border-color 0.15s ease;
+        }
+
+        .topic-item.exam-important {
+            border-left: 3px solid var(--accent);
+        }
+
+        .topic-item[hidden] {
+            display: none;
         }
 
         .topic-item:hover {
@@ -515,6 +636,7 @@
             display: flex;
             align-items: center;
             gap: 0.8rem;
+            min-width: 0;
         }
 
         .topic-num {
@@ -529,6 +651,24 @@
             flex-shrink: 0;
         }
 
+        .topic-right {
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            flex-shrink: 0;
+        }
+
+        .exam-badge {
+            font-size: 0.73rem;
+            font-weight: 700;
+            color: var(--accent);
+            background: var(--accent-tint);
+            border: 1px solid var(--accent-tint-border);
+            padding: 0.18rem 0.55rem;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
         .topic-icon {
             font-size: 1.15rem;
             color: var(--accent);
@@ -537,17 +677,79 @@
         }
 
         .topic-detail {
-            padding: 1rem 1.1rem;
+            padding: 1rem 1.15rem;
             border-top: 1px solid var(--border);
             background: var(--surface);
-            color: var(--muted);
-            font-size: 0.94rem;
-            line-height: 1.6;
             display: none;
         }
 
         .topic-detail.open {
             display: block;
+        }
+
+        .topic-explanation {
+            color: var(--muted);
+            font-size: 0.94rem;
+            line-height: 1.65;
+        }
+
+        /* Past Exam Questions inside Topic Card */
+        .past-questions {
+            margin-top: 1rem;
+            padding-top: 0.95rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .pq-heading {
+            margin: 0 0 0.65rem;
+            font-size: 0.8rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--accent);
+        }
+
+        .pq-list {
+            display: grid;
+            gap: 0.6rem;
+        }
+
+        .pq-card {
+            background: var(--surface-soft);
+            border: 1px solid var(--border);
+            border-radius: 9px;
+            padding: 0.75rem 0.9rem;
+        }
+
+        .pq-meta {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.4rem;
+            margin-bottom: 0.45rem;
+        }
+
+        .pq-tag {
+            font-size: 0.72rem;
+            font-weight: 600;
+            padding: 0.12rem 0.48rem;
+            border-radius: 5px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--muted);
+        }
+
+        .pq-tag.accent {
+            color: var(--accent);
+            background: var(--accent-tint);
+            border-color: var(--accent-tint-border);
+        }
+
+        .pq-text {
+            margin: 0;
+            font-size: 0.9rem;
+            line-height: 1.6;
+            color: var(--ink);
+            overflow-x: auto;
         }
 
         /* Extracted Preview */
@@ -588,6 +790,10 @@
             main {
                 padding: 1.25rem;
             }
+
+            .topic-btn {
+                flex-wrap: wrap;
+            }
         }
     </style>
 </head>
@@ -618,60 +824,86 @@
                 <button type="button" id="about-close" class="about-close">Close ✕</button>
             </div>
             <p>
-                DIU Outline Mapper turns messy university course outlines into a clean, clickable topic checklist
-                with quick beginner-friendly explanations—all on one screen.
+                DIU Outline Mapper turns messy university course outlines into a clean, clickable topic map with
+                plain-English explanations and matching past exam questions—all on one screen. Topic mapping works for
+                <strong>any</strong> course outline; curated past-exam lookup currently covers the SWE courses below.
             </p>
             <div class="coverage-grid">
                 <div class="coverage-item">
-                    <span>Department Coverage</span>
+                    <span>Department</span>
                     <strong>Software Engineering (SWE)</strong>
                 </div>
                 <div class="coverage-item">
-                    <span>Past Question Batches</span>
-                    <strong>253, 261, 262, 263 (SWE Core Courses — Midterm &amp; Final)</strong>
+                    <span>Past Exam Semesters</span>
+                    <strong>Batches 252 – 263 (Midterm &amp; Final)</strong>
                 </div>
             </div>
+            {% if covered_courses %}
+            <ul class="about-courses">
+                {% for c in covered_courses %}
+                <li><strong>{{ c.code }}</strong> — {{ c.title }} ({{ c.count }} Qs)</li>
+                {% endfor %}
+            </ul>
+            {% endif %}
         </section>
 
         <main>
             <p class="subtitle">
-                Upload a DIU course outline (<code>.docx</code> or <code>.pdf</code>) or paste its text below to strip
-                out the clutter and
-                map out every study topic. Click any topic for a short plain-English explanation.
+                Upload a DIU course outline (<code>.docx</code> or <code>.pdf</code>) or paste its text below to map out
+                every study topic, spot exam-tested topics, and read quick explanations.
             </p>
 
             <form id="outline-form">
                 <div class="input-box">
-                    <label for="outline-file">Upload Course Outline (.docx or .pdf, max 5 MB)
-                    </label>
-                    <div class="file-row">
-                        <input type="file" id="outline-file" accept=".docx,.doc,.pdf" />
-                        <button type="button" id="clear-file-btn" class="clear-btn" hidden>Clear file</button>
+                    <label for="outline-file">Drag &amp; Drop or Upload Course Outline (.docx or .pdf, max 5 MB)</label>
+                    <div id="drop-zone" class="file-row">
+                        <label for="outline-file">Upload Course Outline (.docx or .pdf, max 5 MB)</label>
+                        <div class="file-row">
+                            <input type="file" id="outline-file" accept=".docx,.doc,.pdf" />
+                            <button type="button" id="clear-file-btn" class="clear-btn" hidden>Clear file</button>
+                        </div>
+                        <p id="file-note" class="file-note" hidden>
+                            Selected file will be scanned instead of the text box below.
+                        </p>
+
+                        <div class="divider">or paste outline text</div>
+
+                        <label for="outline-text">Course Outline Text</label>
+                        <textarea id="outline-text"
+                            placeholder="Paste your course outline here (weekly schedule, syllabus topics, or course objectives)..."></textarea>
                     </div>
-                    <p id="file-note" class="file-note" hidden>
-                        Selected file will be scanned instead of the text box below.
-                    </p>
 
-                    <div class="divider">or paste outline text</div>
-
-                    <label for="outline-text">Course Outline Text</label>
-                    <textarea id="outline-text"
-                        placeholder="Paste your course outline here (weekly schedule, syllabus topics, or course objectives)..."></textarea>
-                </div>
-
-                <div class="form-actions">
-                    <button type="submit" id="submit-btn" class="primary-btn">Map Topics</button>
-                    <span class="helper-hint">Reads paragraphs &amp; weekly tables; skips dates and exam markers.</span>
-                </div>
+                    <div class="form-actions">
+                        <button type="submit" id="submit-btn" class="primary-btn">Map Topics</button>
+                        <span class="helper-hint">Reads paragraphs &amp; weekly tables; skips dates and exam
+                            markers.</span>
+                    </div>
             </form>
 
             <div id="status" class="status" role="status" aria-live="polite"></div>
 
             <section id="results" hidden>
-                <div class="results-header">
-                    <h2>Course Topics</h2>
-                    <p class="ai-note">AI-generated summary — click any topic to expand.</p>
+                <div class="course-card">
+                    <div class="course-meta">
+                        <span id="course-code-badge" class="course-pill"></span>
+                        <span id="course-dept-badge" class="course-pill muted" hidden></span>
+                        <span id="course-exam-badge" class="course-pill muted"></span>
+                    </div>
+                    <h2 id="course-title"></h2>
+                    <p id="course-summary"></p>
                 </div>
+
+                <div class="results-header">
+                    <div class="results-title-group">
+                        <h3>Course Topics</h3>
+                        <p class="ai-note">Click any topic for an explanation and matching DIU exam questions.</p>
+                    </div>
+                    <div id="filter-group" class="filter-group" hidden>
+                        <button type="button" id="filter-all-btn" class="filter-btn active">All</button>
+                        <button type="button" id="filter-exam-btn" class="filter-btn">Exam Topics</button>
+                    </div>
+                </div>
+
                 <ul id="topic-list" class="topic-list"></ul>
 
                 <details class="extracted">
@@ -700,6 +932,18 @@
         const submitBtn = document.getElementById("submit-btn");
         const statusBox = document.getElementById("status");
         const resultsSection = document.getElementById("results");
+
+        const courseCodeBadge = document.getElementById("course-code-badge");
+        const courseDeptBadge = document.getElementById("course-dept-badge");
+        const courseExamBadge = document.getElementById("course-exam-badge");
+        const courseTitleEl = document.getElementById("course-title");
+        const courseSummaryEl = document.getElementById("course-summary");
+
+        const filterGroup = document.getElementById("filter-group");
+        const filterAllBtn = document.getElementById("filter-all-btn");
+        const filterExamBtn = document.getElementById("filter-exam-btn");
+
+        const resultsNote = document.querySelector(".ai-note");
         const topicList = document.getElementById("topic-list");
         const extractedPreview = document.getElementById("extracted-preview");
 
@@ -733,7 +977,6 @@
             }
         }
 
-        // Default to dark mode unless the user previously chose light
         applyTheme(localStorage.getItem("theme") || "dark");
 
         themeBtn.addEventListener("click", () => {
@@ -764,6 +1007,30 @@
             updateFileState();
         });
 
+        const dropZone = document.getElementById("drop-zone");
+
+        ["dragenter", "dragover"].forEach((eventName) => {
+            dropZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                dropZone.classList.add("drag-over");
+            });
+        });
+
+        ["dragleave", "drop"].forEach((eventName) => {
+            dropZone.addEventListener(eventName, (e) => {
+                e.preventDefault();
+                dropZone.classList.remove("drag-over");
+            });
+        });
+
+        dropZone.addEventListener("drop", (e) => {
+            const files = e.dataTransfer.files;
+            if (files && files.length > 0) {
+                fileInput.files = files;
+                updateFileState();
+            }
+        });
+
         function showStatus(message, type) {
             statusBox.textContent = message;
             statusBox.className = "status " + type;
@@ -773,6 +1040,27 @@
             statusBox.textContent = "";
             statusBox.className = "status";
         }
+        function setTopicFilter(onlyExam) {
+            filterAllBtn.classList.toggle("active", !onlyExam);
+            filterExamBtn.classList.toggle("active", onlyExam);
+
+            let visibleCount = 0;
+            const allItems = topicList.querySelectorAll(".topic-item");
+            allItems.forEach((li) => {
+                const shouldHide = onlyExam && !li.classList.contains("exam-important");
+                li.hidden = shouldHide;
+                if (!shouldHide) visibleCount++;
+            });
+
+            if (onlyExam) {
+                resultsNote.textContent = "Showing " + visibleCount + " exam-tested topics (" + (allItems.length - visibleCount) + " non-exam topics hidden).";
+            } else {
+                resultsNote.textContent = "Click any topic for an explanation and matching DIU exam questions.";
+            }
+        }
+
+        filterAllBtn.addEventListener("click", () => setTopicFilter(false));
+        filterExamBtn.addEventListener("click", () => setTopicFilter(true));
 
         form.addEventListener("submit", async (e) => {
             e.preventDefault();
@@ -814,6 +1102,7 @@
                 clearStatus();
                 currentOutlineText = data.extracted_text;
                 extractedPreview.textContent = currentOutlineText;
+                renderCourseCard(data.course);
                 renderTopics(data.topics);
                 resultsSection.hidden = false;
             } catch (err) {
@@ -823,10 +1112,98 @@
             }
         });
 
+        function renderCourseCard(course) {
+            courseCodeBadge.textContent = course.code || "Course";
+
+            if (course.department) {
+                courseDeptBadge.textContent = course.department;
+                courseDeptBadge.hidden = false;
+            } else {
+                courseDeptBadge.hidden = true;
+            }
+
+            if (course.has_past_questions) {
+                courseExamBadge.textContent =
+                    course.exam_topic_count + " of " + course.total_topics + " topics found in past exams";
+                courseExamBadge.className = "course-pill";
+            } else {
+                courseExamBadge.textContent = "Past exam questions not yet stored for this course";
+                courseExamBadge.className = "course-pill muted";
+            }
+
+            courseTitleEl.textContent = course.title || "Course Outline";
+            courseSummaryEl.textContent = course.summary || "";
+            courseSummaryEl.hidden = !course.summary;
+
+            if (course.has_past_questions && course.exam_topic_count > 0) {
+                filterAllBtn.textContent = "All (" + course.total_topics + ")";
+                filterExamBtn.textContent = "Exam Topics (" + course.exam_topic_count + ")";
+                filterGroup.hidden = false;
+                setTopicFilter(false);
+            } else {
+                filterGroup.hidden = true;
+            }
+        }
+
+        function buildPastQuestionsBlock(questions) {
+            const wrapper = document.createElement("div");
+            wrapper.className = "past-questions";
+
+            const heading = document.createElement("p");
+            heading.className = "pq-heading";
+            heading.textContent = "Past DIU Exam Questions (" + questions.length + ")";
+            wrapper.appendChild(heading);
+
+            const list = document.createElement("div");
+            list.className = "pq-list";
+
+            questions.forEach((pq) => {
+                const card = document.createElement("div");
+                card.className = "pq-card";
+
+                const meta = document.createElement("div");
+                meta.className = "pq-meta";
+
+                const examTag = document.createElement("span");
+                examTag.className = "pq-tag accent";
+                examTag.textContent = "Batch " + pq.batch + " · " + pq.exam;
+                meta.appendChild(examTag);
+
+                if (pq.q_no) {
+                    const qTag = document.createElement("span");
+                    qTag.className = "pq-tag";
+                    qTag.textContent = "Q" + pq.q_no;
+                    meta.appendChild(qTag);
+                }
+
+                if (pq.marks) {
+                    const marksTag = document.createElement("span");
+                    marksTag.className = "pq-tag";
+                    marksTag.textContent = pq.marks + " marks";
+                    meta.appendChild(marksTag);
+                }
+
+                const qText = document.createElement("p");
+                qText.className = "pq-text";
+                qText.textContent = pq.question;
+
+                card.append(meta, qText);
+                list.appendChild(card);
+            });
+
+            wrapper.appendChild(list);
+            renderMath(wrapper);
+            return wrapper;
+        }
+
         function renderTopics(topics) {
-            topics.forEach((topic, index) => {
+            topics.forEach((topicObj, index) => {
+                const topicName = topicObj.name;
+                const pastQuestions = topicObj.past_questions || [];
+                const isExamTopic = pastQuestions.length > 0;
+
                 const li = document.createElement("li");
-                li.className = "topic-item";
+                li.className = isExamTopic ? "topic-item exam-important" : "topic-item";
 
                 const btn = document.createElement("button");
                 btn.type = "button";
@@ -841,18 +1218,38 @@
                 num.textContent = String(index + 1).padStart(2, "0");
 
                 const label = document.createElement("span");
-                label.textContent = topic;
+                label.textContent = topicName;
 
                 titleWrap.append(num, label);
+
+                const rightWrap = document.createElement("span");
+                rightWrap.className = "topic-right";
+
+                if (isExamTopic) {
+                    const badge = document.createElement("span");
+                    badge.className = "exam-badge";
+                    badge.textContent =
+                        "Exam Topic · " + pastQuestions.length + (pastQuestions.length === 1 ? " Q" : " Qs");
+                    rightWrap.appendChild(badge);
+                }
 
                 const icon = document.createElement("span");
                 icon.className = "topic-icon";
                 icon.textContent = "+";
+                rightWrap.appendChild(icon);
 
-                btn.append(titleWrap, icon);
+                btn.append(titleWrap, rightWrap);
 
                 const detail = document.createElement("div");
                 detail.className = "topic-detail";
+
+                const explanationBox = document.createElement("div");
+                explanationBox.className = "topic-explanation";
+                detail.appendChild(explanationBox);
+
+                if (isExamTopic) {
+                    detail.appendChild(buildPastQuestionsBlock(pastQuestions));
+                }
 
                 btn.addEventListener("click", async () => {
                     const isOpen = detail.classList.contains("open");
@@ -867,29 +1264,29 @@
                     btn.setAttribute("aria-expanded", "true");
                     icon.textContent = "−";
 
-                    if (explanationCache[topic]) {
-                        detail.textContent = explanationCache[topic];
-                        renderMath(detail);
+                    if (explanationCache[topicName]) {
+                        explanationBox.textContent = explanationCache[topicName];
+                        renderMath(explanationBox);
                         return;
                     }
 
-                    detail.textContent = "Loading AI explanation...";
+                    explanationBox.textContent = "Loading AI explanation...";
                     try {
                         const res = await fetch("/explain", {
                             method: "POST",
                             headers: { "Content-Type": "application/json" },
-                            body: JSON.stringify({ topic, text: currentOutlineText })
+                            body: JSON.stringify({ topic: topicName, text: currentOutlineText })
                         });
                         const data = await res.json().catch(() => ({}));
                         if (!res.ok) {
-                            detail.textContent = data.error || "Failed to load explanation.";
+                            explanationBox.textContent = data.error || "Failed to load explanation.";
                             return;
                         }
-                        explanationCache[topic] = data.explanation;
-                        detail.textContent = data.explanation;
-                        renderMath(detail);
+                        explanationCache[topicName] = data.explanation;
+                        explanationBox.textContent = data.explanation;
+                        renderMath(explanationBox);
                     } catch {
-                        detail.textContent = "Network error. Click to try again.";
+                        explanationBox.textContent = "Network error. Click to try again.";
                     }
                 });
 
