@@ -1155,7 +1155,7 @@
                 renderTopics(data.topics);
                 resultsSection.hidden = false;
             } catch (err) {
-                showStatus("Could not reach the local server. Is app.py running?", "error");
+                showStatus("Could not reach the server. Check your connection (or wait 30 seconds if the server is waking up) and try again.", "error");
             } finally {
                 submitBtn.disabled = false;
             }
